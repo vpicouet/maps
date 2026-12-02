@@ -1,0 +1,34 @@
+CORENS	ok	22.5s	Core CPI,not seas.adj,,,
+CPTOTNSXN	ok	27.1s	CPI Price, nominal
+CORESA	ok	25.1s	Core CPI,seas.adj,,,
+CPTOTSAXNZGY	ok	29.3s	CPI Price, % y-o-y, nominal, seas. adj.
+CPTOTSAXN	ok	48.4s	CPI Price, nominal, seas. adj.
+DMGSRMRCHNSKD	ok	46.3s	Imports Merchandise, Customs, constant US$, millions
+DMGSRMRCHNSCD	fail	TimeoutError: Page.wait_for_function: Timeout 90000ms exceeded.	Imports Merchandise, Customs, current US$, millions
+DMGSRMRCHSACD	fail	TimeoutError: Page.wait_for_function: Timeout 90000ms exceeded.	Imports Merchandise, Customs, current US$, millions, seas. adj.
+DMGSRMRCHNSXD	ok	35.2s	Imports Merchandise, Customs, Price, US$
+DMGSRMRCHSAXD	ok	27.5s	Imports Merchandise, Customs, Price, US$, seas. adj.
+DMGSRMRCHSAKD	ok	17.4s	Imports Merchandise, Customs, constant US$, millions, seas. adj.
+DPANUSSPB	ok	21.2s	Exchange rate, new LCU per USD extended backward, period average
+DPANUSLCU	ok	17.7s	Official exchange rate, LCU per USD, period average
+DSTKMKTXD	ok	14.8s	Stock Markets, US$
+DPANUSSPF	ok	19.1s	Exchange rate, old LCU per USD extended forward, period average
+DXGSRMRCHNSCD	ok	25.4s	Exports Merchandise, Customs, current US$, millions
+DSTKMKTXN	ok	28.1s	Stock Markets, LCU
+DXGSRMRCHNSXD	ok	21.0s	Exports Merchandise, Customs, Price, US$
+DXGSRMRCHNSKD	ok	38.8s	Exports Merchandise, Customs, constant US$, millions
+DXGSRMRCHSAKD	ok	46.6s	Exports Merchandise, Customs, constant US$, millions, seas. adj.
+DXGSRMRCHSACD	ok	41.5s	Exports Merchandise, Customs, current US$, millions, seas. adj.
+IMPCOV	ok	36.4s	Foreign Reserves, Months Import Cover, Goods
+DXGSRMRCHSAXD	ok	27.5s	Exports Merchandise, Customs, Price, US$, seas. adj.
+IPTOTSAKD	ok	34.5s	Industrial Production, constant US$, seas. adj.
+IPTOTNSKD	ok	41.3s	Industrial Production, constant US$
+NYGDPMKTPSACD	ok	38.1s	GDP,current US$,millions,seas. adj.,
+NEER	ok	39.9s	Nominal Effecive Exchange Rate
+NYGDPMKTPSAKD	ok	46.7s	GDP,constant 2010 US$,millions,seas. adj.,
+NYGDPMKTPSACN	ok	75.6s	GDP,current LCU,millions,seas. adj.,
+REER	ok	77.4s	Real Effective Exchange Rate
+NYGDPMKTPSAKN	ok	34.2s	GDP,constant 2010 LCU,millions,seas. adj.,
+TOTRESV	ok	19.3s	Total Reserves
+RETSALESSA	ok	15.7s	Retail Sales Volume,Index,,,
+UNEMPSA_	ok	15.7s	Unemployment rate,Percent,,,

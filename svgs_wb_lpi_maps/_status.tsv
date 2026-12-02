@@ -1,0 +1,12 @@
+LP.LPI.INFR.RK	ok	18.7s	Quality- of trade and transport-related infrastructure, rank (1=highest performer)
+LP.LPI.CUST.RK	ok	20.5s	Efficiency of the clearance process, rank (1=highest performer)
+LP.LPI.ITRN.RK	ok	3.8s	Ease of arranging competitively priced international shipments, rank (1=highest performer)
+LP.LPI.LOGS.RK	ok	8.6s	Competence and quality of logistics services, rank (1=highest performer)
+LP.LPI.OVRL.RK	ok	18.3s	Logistics performance index: Overall rank (1=highest performance)
+LP.LPI.OVRL.RK.LB	ok	45.3s	Logistics performance index: Overall rank (1=highest performance), lower bound
+LP.LPI.OVRL.RK.UB	ok	54.9s	Logistics performance index: Overall rank (1=highest performance), upper bound
+LP.LPI.OVRL.RK.ZS	ok	51.8s	Logistics performance index: Percent of highest performer)
+LP.LPI.OVRL.XQ.LB	ok	29.2s	Logistics performance index: Overall score (1=low to 5=high), lower bound
+LP.LPI.OVRL.XQ.UB	ok	18.3s	Logistics performance index: Overall score (1=low to 5=high), upper bound
+LP.LPI.TIME.RK	ok	15.7s	Frequency with which shipments reach consignee within scheduled or expected time, rank (1=highest performer)
+LP.LPI.TRAC.RK	ok	34.6s	Ability to track and trace consignments, rank (1=highest performer)

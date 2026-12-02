@@ -1,0 +1,36 @@
+GOV_WGI_CC.EST	ok	4.1s	Control of Corruption - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_CC.SC_LB	ok	29.8s	Control of Corruption - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_CC.SC	ok	22.0s	Control of Corruption - Governance score (0-100)
+GOV_WGI_CC.SE	ok	21.5s	Control of Corruption - Standard error of the governance estimate
+GOV_WGI_CC.SC_UB	fail	TimeoutError: Page.wait_for_function: Timeout 90000ms exceeded.	Control of Corruption - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_GE.EST	fail	TimeoutError: Page.wait_for_function: Timeout 90000ms exceeded.	Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_CC.SR	ok	29.7s	Control of Corruption - Number of sources
+GOV_WGI_GE.SC_LB	ok	29.5s	Government Effectiveness - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_GE.SC	ok	20.1s	Government Effectiveness - Governance score (0-100)
+GOV_WGI_GE.SE	ok	27.7s	Government Effectiveness - Standard error of the governance estimate
+GOV_WGI_GE.SC_UB	ok	40.9s	Government Effectiveness - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_PV.EST	ok	39.0s	Political Stability - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_GE.SR	ok	21.9s	Government Effectiveness - Number of sources
+GOV_WGI_PV.SC_LB	ok	19.0s	Political Stability - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_PV.SC	ok	10.1s	Political Stability - Governance score (0-100)
+GOV_WGI_PV.SE	ok	13.1s	Political Stability - Standard error of the governance estimate
+GOV_WGI_PV.SC_UB	ok	38.5s	Political Stability - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_RL.EST	ok	32.6s	Rule of Law - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_PV.SR	ok	14.0s	Political Stability - Number of sources
+GOV_WGI_RL.SC_LB	ok	19.2s	Rule of Law - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_RL.SC	ok	12.6s	Rule of Law - Governance score (0-100)
+GOV_WGI_RL.SE	ok	7.8s	Rule of Law - Standard error of the governance estimate
+GOV_WGI_RL.SC_UB	ok	15.3s	Rule of Law - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_RQ.EST	ok	15.5s	Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_RL.SR	ok	18.3s	Rule of Law - Number of sources
+GOV_WGI_RQ.SC_LB	ok	19.5s	Regulatory Quality - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_RQ.SC	ok	20.7s	Regulatory Quality - Governance score (0-100)
+GOV_WGI_RQ.SE	ok	19.3s	Regulatory Quality - Standard error of the governance estimate
+GOV_WGI_RQ.SC_UB	ok	20.6s	Regulatory Quality - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_VA.EST	ok	21.6s	Voice and Accountability - Governance estimate (approx. -2.5 to +2.5)
+GOV_WGI_RQ.SR	ok	17.7s	Regulatory Quality - Number of sources
+GOV_WGI_VA.SC_LB	ok	16.9s	Voice and Accountability - Lower bound of the 90% confidence interval for the governance score
+GOV_WGI_VA.SC	ok	10.0s	Voice and Accountability - Governance score (0-100)
+GOV_WGI_VA.SE	ok	10.6s	Voice and Accountability - Standard error of the governance estimate
+GOV_WGI_VA.SC_UB	ok	21.3s	Voice and Accountability - Upper bound of the 90% confidence interval for the governance score
+GOV_WGI_VA.SR	ok	22.1s	Voice and Accountability - Number of sources
