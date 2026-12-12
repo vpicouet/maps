@@ -1,0 +1,1103 @@
+InflationAdjustedGDP	ok	2.8s	Amount Of Economic Activity (Inflation Adjusted): Gross Domestic Production
+Count_Household	ok	9.2s	Households
+Count_HousingUnit	ok	7.7s	Housing Units
+Count_Person	ok	5.7s	Total population
+LifeExpectancy_Person	ok	2.9s	Life Expectancy
+UnemploymentRate_Person	ok	2.8s	Unemployment rate
+Count_CriminalActivities_CombinedCrime	ok	5.2s	Criminal Activities
+Count_CriminalActivities_MurderAndNonNegligentManslaughter	ok	5.0s	Murder and Non Negligent Manslaughter Cases
+Count_CriminalActivities_ViolentCrime	ok	2.8s	Violent Crimes
+Median_Age_Person	ok	4.0s	Median age of population
+Median_Income_Household	ok	5.2s	Median Income for All Households
+Median_Income_Person	ok	5.6s	Median Income of a Population
+AmountFarmInventory_WinterWheatForGrain	ok	3.9s	Winter Wheat Grain Grown
+Amount_Investment	ok	2.8s	Amount Of Investment
+Area_DroughtEvent	ok	7.7s	Area Of Drought Event
+Area_Farm	ok	5.2s	Total Farm Area
+Area_FloodEvent	ok	5.3s	Area Of Flood Event
+AtmosphericPressure_SurfaceLevel	ok	5.8s	Atmospheric Pressure Of Place: Surface Level
+Count_1000OnwardsAcre	ok	4.9s	Farms of More Than 1000 Acres
+Count_BlizzardEvent	ok	6.3s	Count Of Blizzard Event
+Count_ColdWindChillEvent	ok	5.3s	Count Of Cold Wind Chill Event
+Count_DenseFogEvent	ok	5.3s	Count Of Dense Fog Event
+Count_DroughtEvent	ok	11.4s	Droughts
+Count_ExcessiveHeatEvent	ok	8.9s	Count Of Excessive Heat Event
+Count_ExtremeColdWindChillEvent	ok	4.6s	Count Of Extreme Cold Wind Chill Event
+Count_Farm	ok	5.6s	Farms
+Count_FlashFloodEvent	ok	4.3s	Count Of Flash Flood Event
+Count_FloodEvent	ok	18.7s	Floods
+Count_FrostFreezeEvent	ok	5.6s	Count Of Frost Freeze Event
+Count_FunnelCloudEvent	ok	9.8s	Count Of Funnel Cloud Event
+Count_HailEvent	ok	7.0s	Count Of Hail Event
+Count_HeatEvent	ok	19.8s	Heat Waves
+Count_HeavyRainEvent	ok	7.1s	Heavy Rains
+Count_HeavySnowEvent	ok	4.0s	Heavy Snows
+Count_HighWindEvent	ok	4.1s	Count Of High Wind Event
+Count_IceStormEvent	ok	3.9s	Count Of Ice Storm Event
+Count_LightningEvent	ok	3.9s	Count Of Lightning Event
+Count_MedicareEnrollee	ok	4.5s	Count Of Medicare Enrollee
+Count_StrongWindEvent	ok	5.2s	Count Of Strong Wind Event
+Count_ThunderstormWindEvent	ok	7.8s	Count Of Thunderstorm Wind Event
+Count_TornadoEvent	ok	14.5s	Count Of Tornado Event
+Count_VehicleCrashIncident	ok	51.1s	Count of vehicle crash incidents
+Count_WildfireEvent	ok	3.9s	Wildfires
+Count_WildlandFireEvent	ok	3.6s	Count Of Wildland Fire Event
+Count_WinterStormEvent	ok	3.9s	Count Of Winter Storm Event
+Count_WinterWeatherEvent	ok	3.9s	Count Of Winter Weather Event
+DewPointTemperature_SurfaceLevel	ok	4.9s	Dew Point Temperature Of Place: Surface Level
+Expenses_Farm	ok	3.7s	Total Farm Expenses
+Income_Farm	ok	3.8s	Total Farm Income
+Max_Temperature	ok	6.9s	Maximum Temperature
+Mean_Temperature	ok	4.9s	Mean Temperature Of Place
+Min_Temperature	ok	4.6s	Min Temperature Of Place
+MinimumWage_Person	ok	3.7s	Minimum Wage Of Person
+WithdrawalRate_Water	ok	3.6s	Rate of Water Withdrawal
+Amount_FarmInventory_BarleyForGrain	ok	3.7s	Barley Grown
+Amount_FarmInventory_CornForGrain	ok	3.9s	Corn Grown
+Amount_FarmInventory_CornForSilageOrGreenchop	ok	3.8s	Silage Produced
+Amount_FarmInventory_Forage	ok	8.9s	Forage Produced
+Amount_FarmInventory_OatsForGrain	ok	3.9s	Oats Grown
+Amount_FarmInventory_SunflowerSeed	ok	3.6s	Sunflowerseed Grown
+Amount_FarmInventory_WheatForGrain	ok	3.6s	Wheat Grown
+Amount_Investment_EconomicAdjustmentAssistance	ok	3.7s	Amount Of Investment: Economic Adjustment Assistance
+Amount_Investment_ProgramPlanning	ok	4.0s	Amount Of Investment: Program Planning
+Amount_Investment_PublicWorks	ok	3.8s	Amount Of Investment: Public Works
+Amount_Investment_RegionalInnovationStrategies	ok	4.0s	Amount Of Investment: Regional Innovation Strategies
+Amount_Investment_TechnicalAssistance	ok	3.8s	Amount Of Investment: Technical Assistance
+Annual_Count_ElectricityConsumer	ok	3.7s	Electricity Consumers in a Year
+Annual_Generation_Electricity	ok	3.7s	Annual Energy Generation (All Fuels, All Sectors)
+Annual_RetailSales_Electricity	ok	3.6s	Retail sales of electricity, all sectors, annual
+Annual_SalesRevenue_Electricity	ok	3.7s	Revenue from retail sales of electricity, all sectors, annual
+Area_Farm_BarleyForGrain	ok	3.6s	Total Area of Barley Farms
+Area_Farm_CornForGrain	ok	3.7s	Total Area of Farms Growing Corn
+Area_Farm_CornForSilageOrGreenchop	ok	3.9s	Total Area of Farms for Silage
+Area_Farm_Cropland	ok	3.6s	Area of Farms Used for Crop Cultivation
+Area_Farm_Forage	ok	3.6s	Area Of Farm: Forage
+Area_Farm_HarvestedCropland	ok	3.6s	Area of Farms With Harvested Cropland
+Area_Farm_IrrigatedLand	ok	3.5s	Area of Irrigated Lands on Farms
+Area_Farm_OatsForGrain	ok	3.6s	Area of Farms Growing Oats
+Area_Farm_Orchards	ok	3.7s	Total Area of Farms With Orchards
+Area_Farm_Potatoes	ok	3.7s	Area of Farms Growing Potatoes
+Area_Farm_SorghumForSilageOrGreenchop	ok	3.7s	Area Of Farm: Sorghum For Silage Or Greenchop
+Area_Farm_SweetPotatoes	ok	3.6s	Area of Farms Growing Sweet Potatoes
+Area_Farm_VegetablesHarvestedForSale	ok	3.6s	Area of Farms Growing Vegetables for Sale
+Area_Farm_WheatForGrain	ok	3.6s	Area of Farms Growing Wheat
+Area_Farm_WinterWheatForGrain	ok	3.7s	Area of Farms Growing Winter Wheat
+Count_BirthEvent_LiveBirth	ok	3.9s	Total number of reported live births
+Count_CriminalActivities_AggravatedAssault	ok	3.8s	Aggravated Assault Cases
+Count_CriminalActivities_Burglary	ok	3.7s	Burglaries
+Count_CriminalActivities_ForcibleRape	ok	3.7s	Forcible Rapes
+Count_CriminalActivities_LarcenyTheft	ok	3.8s	Larceny Theft Cases
+Count_CriminalActivities_MotorVehicleTheft	ok	3.6s	Motor Vehicle Thefts
+Count_CriminalActivities_PropertyCrime	ok	2.8s	Property Related Crimes
+Count_CriminalActivities_Robbery	ok	3.7s	Robberies
+Count_CriminalIncidents_IsHateCrime	ok	3.8s	Hate Crime Incidents
+Count_Death_10To14Years	ok	3.9s	Deaths aged 10 to 14
+Count_Death_15To19Years	ok	3.9s	Deaths aged 15 to 19
+Count_Death_15To64Years	ok	3.9s	Deaths aged 15 to 64
+Count_Death_20To24Years	ok	3.9s	Deaths aged 20 to 24
+Count_Death_25To29Years	ok	3.9s	Deaths aged 25 to 29
+Count_Death_30To34Years	ok	4.0s	Deaths aged 30 to 34
+Count_Death_35To39Years	ok	3.8s	Deaths aged 35 to 39
+Count_Death_40To44Years	ok	3.9s	Deaths aged 40 to 44
+Count_Death_45To49Years	ok	4.0s	Deaths aged 45 to 49
+Count_Death_50To54Years	ok	3.9s	Deaths aged 50 to 54
+Count_Death_55To59Years	ok	3.9s	Deaths aged 55 to 59
+Count_Death_5To9Years	ok	4.5s	Deaths aged 5 to 9
+Count_Death_60To64Years	ok	4.0s	Deaths aged 60 to 64
+Count_Death_65OrMoreYears	ok	3.9s	Deaths aged 65 and over
+Count_Death_65To69Years	ok	4.0s	Deaths aged 65 to 69
+Count_Death_70To74Years	ok	4.1s	Deaths aged 70 to 74
+Count_Death_75To79Years	ok	3.9s	Deaths aged 75 to 79
+Count_Death_80OrMoreYears	ok	4.2s	Deaths aged 80 and over
+Count_Death_AbnormalNotClassfied	ok	3.9s	Count Of Mortality Event: ICD 10/R 00-R 99
+Count_Death_CertainConditionsOriginatingInThePerinatalPeriod	ok	3.9s	Count Of Mortality Event: ICD 10/P 00-P 96
+Count_Death_CertainInfectiousParasiticDiseases	ok	3.9s	Count Of Mortality Event: ICD 10/A 00-B 99
+Count_Death_CongenitalMalformationsDeformationsChromosomalAbnormalities	ok	3.8s	Count Of Mortality Event: ICD 10/Q 00-Q 99
+Count_Death_DiseasesOfBloodAndBloodFormingOrgansAndImmuneDisorders	ok	3.8s	Count Of Mortality Event: ICD 10/D 50-D 89
+Count_Death_DiseasesOfTheCirculatorySystem	ok	5.0s	Deaths From Diseases of the Circulatory System
+Count_Death_Female	ok	3.9s	Count Of Mortality Event: Female
+Count_Death_Male	ok	4.2s	Count Of Mortality Event: Male
+Count_Death_Neoplasms	ok	3.9s	Deaths From Neoplasms (Tumors or Abnormal Growths)
+Count_Death_Upto14Years	ok	3.9s	Deaths aged up to 14
+Count_Death_Upto4Years	ok	4.0s	Deaths aged up to 4
+Count_Establishment_NAICSAdministrativeSupportWasteManagementRemediationServices	ok	3.9s	Count Of BLS Establishment: NAICS/56
+Count_Establishment_NAICSConstruction	ok	3.9s	Count Of BLS Establishment: NAICS/23
+Count_Establishment_NAICSFinanceInsurance	ok	3.8s	Count Of BLS Establishment: NAICS/52
+Count_Establishment_NAICSGoodsProducing	ok	3.9s	Count Of BLS Establishment: NAICS/101
+Count_Establishment_NAICSInformation	ok	4.2s	Count Of BLS Establishment: NAICS/51
+Count_Establishment_NAICSNonclassifiable	ok	4.1s	Count Of BLS Establishment: NAICS/99
+Count_Establishment_NAICSOtherServices	ok	3.8s	Count Of BLS Establishment: NAICS/81
+Count_Establishment_NAICSPublicAdministration	ok	3.9s	Count Of BLS Establishment: NAICS/92
+Count_Establishment_NAICSRealEstateRentalLeasing	ok	3.9s	Count Of BLS Establishment: NAICS/53
+Count_Establishment_NAICSServiceProviding	ok	3.9s	Count Of BLS Establishment: NAICS/102
+Count_Establishment_NAICSTotalAllIndustries	ok	4.0s	Count Of BLS Establishment: NAICS/10
+Count_Establishment_NAICSUtilities	ok	5.0s	Count Of BLS Establishment: NAICS/22
+Count_FarmInventory_BeefCows	ok	3.6s	Beef Cows on a Farm
+Count_FarmInventory_Broilers	ok	3.7s	Broiler Chickens on a Farm
+Count_FarmInventory_CattleAndCalves	ok	3.7s	Cattle and Calves on a Farm
+Count_FarmInventory_HogsAndPigs	ok	4.0s	Hogs and Pigs on a Farm
+Count_FarmInventory_Layers	ok	3.7s	Laying Hens on a Farm
+Count_FarmInventory_MilkCows	ok	3.9s	Milk Cows on a Farm
+Count_FarmInventory_SheepAndLambs	ok	3.7s	Sheep and Lambs on a Farm
+Count_Farm_100000OnwardsUSDollar	ok	3.6s	Count Of Farm: US Dollar 100000 Onwards
+Count_Farm_10000To24999USDollar	ok	3.6s	Count Of Farm: US Dollar 10000 To 24999
+Count_Farm_180To499Acre	ok	3.6s	Farms From 180 to 500 Acres
+Count_Farm_25000To49999USDollar	ok	4.9s	Count Of Farm: US Dollar 25000 To 49999
+Count_Farm_2500To4999USDollar	ok	9.2s	Count Of Farm: US Dollar 2500 To 4999
+Count_Farm_50000To99999USDollar	ok	20.5s	Count Of Farm: US Dollar 50000 To 99999
+Count_Farm_5000To9999USDollar	ok	4.0s	Count Of Farm: US Dollar 5000 To 9999
+Count_Farm_500To999Acre	ok	3.6s	Farms From 500 to 1000 Acres
+Count_Farm_50To179Acre	ok	3.6s	Farms From 50 to 180 Acres
+Count_Farm_BarleyForGrain	ok	3.6s	Barley Farms
+Count_Farm_BeefCows	ok	3.7s	Farms With Beef Cows
+Count_Farm_Broilers	ok	6.2s	Farms With Broilers (Young Chickens)
+Count_Farm_CattleAndCalves	ok	8.6s	Cattle Farms
+Count_Farm_CornForGrain	ok	15.1s	Farms Growing Corn
+Count_Farm_CornForSilageOrGreenchop	ok	64.8s	Farms for Silage
+Count_Farm_Cropland	ok	3.9s	Farms With Crop Cultivation
+Count_Farm_Forage	ok	7.2s	Count Of Farm: Forage
+Count_Farm_HarvestedCropland	ok	6.7s	Farms With Harvested Cropland
+Count_Farm_HogsAndPigs	ok	4.7s	Farms With Hogs and Pigs
+Count_Farm_IrrigatedLand	ok	4.6s	Farms With Irrigated Lands
+Count_Farm_Layers	ok	4.7s	Farms With Layers (Chickens Used for Egg Production)
+Count_Farm_MilkCows	ok	3.6s	Farms With Milk Cows
+Count_Farm_OatsForGrain	ok	7.3s	Farms Growing Oats
+Count_Farm_Orchards	ok	3.6s	Farms With Orchards
+Count_Farm_Potatoes	ok	3.7s	Farms Growing Potatoes
+Count_Farm_ReceivedGovernmentPayment	ok	3.6s	Farms Receiving Government Payments
+Count_Farm_ReportedIncome	ok	4.2s	Count Of Farm: Reported Income
+Count_Farm_ReportedNetIncome	ok	3.6s	Count Of Farm: Reported Net Income
+Count_Farm_SheepAndLambs	ok	3.7s	Farms With Sheep and Lambs
+Count_Farm_SorghumForGrain	ok	3.6s	Farms Growing Sorghum
+Count_Farm_SorghumForSilageOrGreenchop	ok	3.6s	Count Of Farm: Sorghum For Silage Or Greenchop
+Count_Farm_SunflowerSeed	ok	3.6s	Farms Growing Sunflower Seeds
+Count_Farm_SweetPotatoes	ok	3.6s	Farms Growing Sweet Potatoes
+Count_Farm_Upto1000USDollar	ok	3.6s	Count Of Farm: US Dollar Upto 1000
+Count_Farm_VegetablesHarvestedForSale	ok	3.6s	Farms Growing Vegetables for Sale
+Count_Farm_WheatForGrain	ok	6.1s	Farms Growing Wheat
+Count_Farm_WinterWheatForGrain	ok	7.4s	Farms Growing Winter Wheat
+Count_Household_AsianAndPacificIslandLanguagesSpokenAtHome	ok	4.1s	Count Of Household: Asian And Pacific Island Languages
+Count_Household_FamilyHousehold	ok	4.2s	Count Of Household: Family Household
+Count_Household_HouseholderAge25To44Years	ok	3.9s	Count Of Household: Years 25 To 44
+Count_Household_HouseholderAge45To64Years	ok	3.9s	Count Of Household: Years 45 To 64
+Count_Household_HouseholderAge65OrMoreYears	ok	3.9s	Count Of Household: Years 65 Onwards
+Count_Household_HouseholderAgeUpto25Years	ok	4.3s	Count Of Household: Years Upto 25
+Count_Household_HouseholderRaceAmericanIndianOrAlaskaNativeAlone	ok	7.5s	Count Of Household: American Indian Or Alaska Native Alone
+Count_Household_HouseholderRaceAsianAlone	ok	4.8s	Count Of Household: Asian Alone
+Count_Household_HouseholderRaceBlackOrAfricanAmericanAlone	ok	4.1s	Count Of Household: Black Or African American Alone
+Count_Household_HouseholderRaceHispanicOrLatino	ok	6.9s	Count Of Household: Hispanic Or Latino
+Count_Household_HouseholderRaceNativeHawaiianOrOtherPacificIslanderAlone	ok	4.1s	Count Of Household: Native Hawaiian Or Other Pacific Islander Alone
+Count_Household_HouseholderRaceSomeOtherRaceAlone	ok	3.9s	Count Of Household: Some Other Race Alone
+Count_Household_HouseholderRaceTwoOrMoreRaces	ok	4.0s	Count Of Household: Two Or More Races
+Count_Household_HouseholderRaceWhiteAlone	ok	3.9s	Count Of Household: White Alone
+Count_Household_HouseholderRaceWhiteAloneNotHispanicOrLatino	ok	3.9s	Count Of Household: White Alone Not Hispanic Or Latino
+Count_Household_IncomeOf100000To124999USDollar	ok	4.2s	Households With an Income Between $100,000 and $124,999
+Count_Household_IncomeOf100000To149999InflationAdjustedUSDCurrentYear	ok	3.7s	Households With Income $100,000-$149,999 in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf10000OrLessInflationAdjustedUSDCurrentYear	ok	3.7s	Households With Income $10,000 or Less in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf10000To14999InflationAdjustedUSDCurrentYear	ok	3.7s	Households With Income $10,000-$14,999 in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf10000To14999USDollar	ok	3.8s	Households With an Income Between $10,000 and $14,999
+Count_Household_IncomeOf125000To149999USDollar	ok	3.9s	Households With an Income Between $125,000 and $149,999
+Count_Household_IncomeOf150000To199999InflationAdjustedUSDCurrentYear	ok	3.6s	Households With Income $150,000-$199,999 in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf150000To199999USDollar	ok	3.8s	Households With an Income Between $150,000 and $199,999
+Count_Household_IncomeOf15000To19999USDollar	ok	3.9s	Count Of Household: US Dollar 15000 To 19999
+Count_Household_IncomeOf15000To24999InflationAdjustedUSDCurrentYear	ok	3.9s	Households With Income $15,000-$24,999 in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf200000OrMoreInflationAdjustedUSDCurrentYear	ok	6.8s	Households With Income $200,000 or More in Current Year Inflation-Adjusted USD
+Count_Household_IncomeOf200000OrMoreUSDollar	ok	8.1s	Households With an Income of $200,000 or More
+Count_Household_IncomeOf20000To24999USDollar	ok	3.9s	Households With an Income Between $20,000 and $24,999
+Count_Household_IncomeOf25000To29999USDollar	ok	4.0s	Count Of Household: US Dollar 25000 To 29999
+Count_Household_IncomeOf25000To34999InflationAdjustedUSDCurrentYear	ok	3.8s	Households With Income $25,000-$34,999 in Current Year Inflation-Adjusted Dollars
+Count_Household_IncomeOf30000To34999USDollar	ok	4.0s	Count Of Household: US Dollar 30000 To 34999
+Count_Household_IncomeOf35000To39999USDollar	ok	12.4s	Count Of Household: US Dollar 35000 To 39999
+Count_Household_IncomeOf35000To49999InflationAdjustedUSDCurrentYear	ok	3.9s	Households With Income $35,000-$49,999 in Current Year Inflation-Adjusted Dollars
+Count_Household_IncomeOf40000To44999USDollar	ok	6.7s	Households With an Income Between $40,000 and $44,999
+Count_Household_IncomeOf45000To49999USDollar	ok	3.9s	Count Of Household: US Dollar 45000 To 49999
+Count_Household_IncomeOf50000To59999USDollar	ok	4.1s	Households With an Income Between $50,000 and $59,999
+Count_Household_IncomeOf50000To74999InflationAdjustedUSDCurrentYear	ok	3.7s	Households With Income $50,000-$74,999 in Current Year Inflation-Adjusted Dollars
+Count_Household_IncomeOf60000To74999USDollar	ok	22.4s	Households With an Income Between $60,000 and $74,999
+Count_Household_IncomeOf75000To99999InflationAdjustedUSDCurrentYear	ok	3.9s	Households With Income $75,000-$99,999 in Current Year Inflation-Adjusted Dollars
+Count_Household_IncomeOf75000To99999USDollar	ok	3.8s	Households With an Income Between $75,000 and $99,999
+Count_Household_IncomeOfUpto10000USDollar	ok	3.9s	Households With an Income of $10,000 or Less
+Count_Household_LimitedEnglishSpeakingHousehold	ok	4.0s	Count Of Household: Limited English Speaking Household
+Count_Household_MarriedCoupleFamilyHousehold	ok	3.9s	Households Containing a Married Couple
+Count_Household_NoHealthInsurance	ok	3.7s	Households Without Health Insurance
+Count_Household_NonInstitutionalized	ok	3.6s	Household Reference Person in Universe: Non-Institutional
+Count_Household_NonfamilyHousehold	ok	3.8s	Households Where a Person Lives Alone or Where the Householder Shares the Home Exclusively With Population to Whom They 
+Count_Household_OtherFamilyHousehold	ok	3.8s	Count Of Household: Other Family Household
+Count_Household_OtherIndoEuropeanLanguagesSpokenAtHome	ok	3.7s	Count Of Household: Other Indo European Languages
+Count_Household_OtherLanguagesSpokenAtHome	ok	3.7s	Count Of Household: Other Languages
+Count_Household_SingleFatherFamilyHousehold	ok	3.7s	Count Of Household: Single Father Family Household
+Count_Household_SingleMotherFamilyHousehold	ok	3.9s	Count Of Household: Single Mother Family Household
+Count_Household_SpanishSpokenAtHome	ok	3.9s	Count Of Household: Spanish
+Count_Household_With0AvailableVehicles	ok	3.6s	Count Of Household: Available Vehicles 0
+Count_Household_With1AvailableVehicles	ok	3.6s	Count Of Household: Available Vehicles 1
+Count_Household_With1Person	ok	3.7s	Count Of Household: Person 1
+Count_Household_With2AvailableVehicles	ok	3.6s	Count Of Household: Available Vehicles 2
+Count_Household_With2Person	ok	3.8s	Count Of Household: Person 2
+Count_Household_With3AvailableVehicles	ok	3.6s	Count Of Household: Available Vehicles 3
+Count_Household_With3Person	ok	4.8s	Count Of Household: Person 3
+Count_Household_With4OrMoreAvailableVehicles	ok	3.6s	Count Of Household: Available Vehicles 4 Onwards
+Count_Household_With4OrMorePerson	ok	3.7s	Count Of Household: Person 4 Onwards
+Count_Household_WithFoodStampsInThePast12Months	ok	3.9s	Households Receiving Food Stamps in the Past Year
+Count_Household_WithoutFoodStampsInThePast12Months	ok	3.9s	Households Not Receiving Food Stamps in Last Year
+Count_HousingUnit_1940To1949DateBuilt	ok	4.1s	Housing Units Built Between 1940 and 1949
+Count_HousingUnit_1950To1959DateBuilt	ok	3.7s	Housing Units Built Between 1950 and 1959
+Count_HousingUnit_1960To1969DateBuilt	ok	3.8s	Housing Units Built Between 1960 and 1969
+Count_HousingUnit_1970To1979DateBuilt	ok	3.6s	Housing Units Built Between 1970 and 1979
+Count_HousingUnit_1980To1989DateBuilt	ok	3.7s	Housing Units Built Between 1980 and 1989
+Count_HousingUnit_1990To1999DateBuilt	ok	3.7s	Housing Units Built Between 1990 and 1999
+Count_HousingUnit_2000To2009DateBuilt	ok	4.0s	Housing Units Built Between 2000 and 2009
+Count_HousingUnit_Before1939DateBuilt	ok	3.6s	Housing Units Built Before 1939
+Count_HousingUnit_HomeValue1000000To1499999USDollar	ok	3.7s	Homes Valued Between $1,000,000 and $1,499,999
+Count_HousingUnit_HomeValue100000To124999USDollar	ok	3.6s	Homes Valued Between $100,000 and $124,999
+Count_HousingUnit_HomeValue100000To199999USDollar	ok	3.7s	Count Of Housing Unit: US Dollar 100000 To 199999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HomeValue10000To14999USDollar	ok	3.7s	Homes Valued Between $10,000 and $14,999
+Count_HousingUnit_HomeValue125000To149999USDollar	ok	3.7s	Homes Valued Between $125,000 and $149,999
+Count_HousingUnit_HomeValue1500000To1999999USDollar	ok	3.7s	Homes Valued Between $1,500,000 and $1,999,999
+Count_HousingUnit_HomeValue150000To174999USDollar	ok	3.6s	Homes Valued Between $150,000 and $174,999
+Count_HousingUnit_HomeValue15000To19999USDollar	ok	3.8s	Homes Valued Between $15,000 to $19,999
+Count_HousingUnit_HomeValue175000To199999USDollar	ok	3.7s	Homes Valued Between $175,000 to $199,999
+Count_HousingUnit_HomeValue2000000OrMoreUSDollar	ok	3.8s	Homes Valued at $2,000,000 or More
+Count_HousingUnit_HomeValue200000To249999USDollar	ok	3.7s	Homes Valued Between $200,000 to $249,999
+Count_HousingUnit_HomeValue200000To299999USDollar	ok	4.4s	Count Of Housing Unit: US Dollar 200000 To 299999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HomeValue20000To24999USDollar	ok	3.6s	Homes Valued Between $20,000 to $24,999
+Count_HousingUnit_HomeValue250000To299999USDollar	ok	3.8s	Homes Valued Between $250,000 to $299,999
+Count_HousingUnit_HomeValue25000To29999USDollar	ok	3.7s	Homes Valued Between $25,000 to $29,999
+Count_HousingUnit_HomeValue300000To399999USDollar	ok	5.4s	Housing Units Valued at $300,000-$399,999
+Count_HousingUnit_HomeValue300000To499999USDollar	ok	3.7s	Count Of Housing Unit: US Dollar 300000 To 499999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HomeValue30000To34999USDollar	ok	3.9s	Homes Valued Between $30,000 to $34,999
+Count_HousingUnit_HomeValue35000To39999USDollar	ok	3.7s	Homes Valued Between $35,000 to $39,999
+Count_HousingUnit_HomeValue400000To499999USDollar	ok	3.7s	Housing Units Valued at $400,000-$499,999
+Count_HousingUnit_HomeValue40000To49999USDollar	ok	3.7s	Homes Valued Between $40,000 to $49,999
+Count_HousingUnit_HomeValue500000To749999USDollar	ok	3.7s	Housing Units Valued at $500,000-$749,999
+Count_HousingUnit_HomeValue500000To999999USDollar	ok	3.8s	Count Of Housing Unit: US Dollar 500000 To 999999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HomeValue50000To59999USDollar	ok	5.0s	Homes Valued Between $50,000 to $59,999
+Count_HousingUnit_HomeValue50000To99999USDollar	ok	3.9s	Count Of Housing Unit: US Dollar 50000 To 99999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HomeValue60000To69999USDollar	ok	4.6s	Homes Valued Between $60,000 to $69,999
+Count_HousingUnit_HomeValue70000To79999USDollar	ok	4.0s	Homes Valued Between $70,000 to $79,999
+Count_HousingUnit_HomeValue750000To999999USDollar	ok	3.7s	Housing Units Valued at $750,000-$999,999
+Count_HousingUnit_HomeValue80000To89999USDollar	ok	3.9s	Homes Valued Between $80,000 to $89,999
+Count_HousingUnit_HomeValue90000To99999USDollar	ok	4.1s	Homes Valued Between $90,000 to $99,999
+Count_HousingUnit_HomeValueUpto10000USDollar	ok	3.9s	Homes Valued at $10,000 or Less
+Count_HousingUnit_HomeValueUpto49999USDollar	ok	3.7s	Count Of Housing Unit: US Dollar Upto 49999, Occupied Housing Unit, Owner Occupied
+Count_HousingUnit_HouseholderRaceAmericanIndianAndAlaskaNativeAlone	ok	3.8s	Count Of Housing Unit: American Indian And Alaska Native Alone, Occupied Housing Unit
+Count_HousingUnit_HouseholderRaceAmericanIndianOrAlaskaNativeAlone	ok	3.9s	Homes Whose Householder Identifies as American Indian or Alaska Native Alone
+Count_HousingUnit_HouseholderRaceAsianAlone	ok	3.9s	Homes Whose Householder Identifies as Asian Alone
+Count_HousingUnit_HouseholderRaceBlackOrAfricanAmericanAlone	ok	3.8s	Homes Whose Householder Identifies as Black or African American Alone
+Count_HousingUnit_HouseholderRaceHispanicOrLatino	ok	3.9s	Homes Whose Householder Identifies as Hispanic or Latino
+Count_HousingUnit_HouseholderRaceNativeHawaiianAndOtherPacificIslanderAlone	ok	3.9s	Count Of Housing Unit: Native Hawaiian And Other Pacific Islander Alone, Occupied Housing Unit
+Count_HousingUnit_HouseholderRaceNativeHawaiianOrOtherPacificIslanderAlone	ok	3.9s	Homes Whose Householder Identifies as Native Hawaiian or Other Pacific Islander Alone
+Count_HousingUnit_HouseholderRaceSomeOtherRaceAlone	ok	3.8s	Homes Whose Householder Identifies as Some Other Race Alone
+Count_HousingUnit_HouseholderRaceTwoOrMoreRaces	ok	23.2s	Homes Whose Householder Identifies as Two or More Races
+Count_HousingUnit_HouseholderRaceWhiteAlone	ok	3.9s	Homes Whose Householder Identifies as White Alone
+Count_HousingUnit_HouseholderRaceWhiteAloneNotHispanicOrLatino	ok	3.9s	Count Of Housing Unit: White Alone Not Hispanic Or Latino, Occupied Housing Unit
+Count_HousingUnit_NoCashRent	ok	6.1s	Count Of Housing Unit: No Cash Rent, Occupied Housing Unit, Renter Occupied
+Count_HousingUnit_OccupiedHousingUnit	ok	4.2s	Count Of Housing Unit: Occupied Housing Unit
+Count_HousingUnit_OwnerOccupied	ok	3.9s	Owner-Occupied Homes
+Count_HousingUnit_RenterOccupied	ok	3.9s	Renter-Occupied Homes
+Count_HousingUnit_VacantHousingUnit	ok	2.9s	Vacant Housing Units
+Count_HousingUnit_WithCashRent	ok	35.9s	Count Of Housing Unit: With Cash Rent, Occupied Housing Unit, Renter Occupied
+Count_HousingUnit_WithTotal1Rooms	ok	3.7s	Count Of Housing Unit: Rooms 1
+Count_HousingUnit_WithTotal2Rooms	ok	3.7s	Count Of Housing Unit: Rooms 2
+Count_HousingUnit_WithTotal3Rooms	ok	3.7s	Count Of Housing Unit: Rooms 3
+Count_HousingUnit_WithTotal4Rooms	ok	4.7s	Count Of Housing Unit: Rooms 4
+Count_HousingUnit_WithTotal5Rooms	ok	3.7s	Count Of Housing Unit: Rooms 5
+Count_HousingUnit_WithTotal6Rooms	ok	4.0s	Count Of Housing Unit: Rooms 6
+Count_HousingUnit_WithTotal7Rooms	ok	4.0s	Count Of Housing Unit: Rooms 7
+Count_HousingUnit_WithTotal8Rooms	ok	3.7s	Count Of Housing Unit: Rooms 8
+Count_HousingUnit_WithTotal9OrMoreRooms	ok	3.7s	Count Of Housing Unit: Rooms 9 Onwards
+Count_MedicalConditionIncident_ConditionCampylobacteriosis	ok	4.3s	Count of Campylobacteriosis incidents
+Count_MedicalConditionIncident_ConditionChlamydia	ok	4.6s	Count of Chlamydia trachomatis infection incidents
+Count_MedicalConditionIncident_ConditionCryptosporidiosis	ok	4.7s	Count of Cryptosporidiosis incidents
+Count_MedicalConditionIncident_ConditionGiardiasis	ok	4.5s	Count of Giardiasis incidents
+Count_MedicalConditionIncident_ConditionGonorrhea	ok	4.9s	Count of Gonorrhea incidents
+Count_MedicalConditionIncident_ConditionHumanGranulocyticAnaplasmosis	ok	4.1s	Count of Anaplasma phagocytophilum infection incidents
+Count_MedicalConditionIncident_ConditionHumanMonocyticEhrlichiosis	ok	3.7s	Count of Ehrlichia chaffeensis incidents
+Count_MedicalConditionIncident_ConditionLegionnairesDisease	ok	4.3s	Count of Legionellosis incidents
+Count_MedicalConditionIncident_ConditionMalaria	ok	4.2s	Count of Malaria incidents
+Count_MedicalConditionIncident_ConditionMumps	ok	3.8s	Count of Mumps incidents
+Count_MedicalConditionIncident_ConditionNovelInfluenzaAViralInfection	ok	3.7s	Count of Novel Influenza A virus infections incidents
+Count_MedicalConditionIncident_ConditionParatyphoid	ok	3.7s	Count of Paratyphoid incidents
+Count_MedicalConditionIncident_ConditionPertussis	ok	4.1s	Count of Pertussis incidents
+Count_MedicalConditionIncident_ConditionSalmonellosisExceptTyphiAndParatyphi	ok	4.2s	Count of Salmonellosis incidents
+Count_MedicalConditionIncident_ConditionShigaToxinEColi	ok	4.3s	Count of Shiga toxin-producing Escherichia Coli incidents
+Count_MedicalConditionIncident_ConditionShigellosis	ok	6.4s	Count of Shigellosis incidents
+Count_MedicalConditionIncident_ConditionSyphilisPrimaryAndSecondary	ok	4.4s	Count of Syphilis primary and secondary incidents
+Count_MedicalConditionIncident_ConditionTetanus	ok	3.7s	Count of Tetanus incidents
+Count_MedicalConditionIncident_ConditionTuberculosis	ok	4.5s	Count of Tuberculosis incidents
+Count_MedicalConditionIncident_ConditionTyphoidFever	ok	3.7s	Count of Typhoid fever incidents
+Count_MedicalConditionIncident_ConditionVancomycinResistantStaphylococcusAureus	ok	3.7s	Count of Vancomycin-resistant Staphylococcus aureus incidents
+Count_MedicalConditionIncident_FoodborneTransmission	ok	3.9s	Count Of Medical Condition Incident: Foodborne Transmission
+Count_MedicalConditionIncident_PersonToPersonTransmission	ok	3.8s	Count Of Medical Condition Incident: Person To Person Transmission
+Count_MedicalConditionIncident_WaterborneTransmission	ok	3.7s	Count Of Medical Condition Incident: Waterborne Transmission
+Count_MedicareEnrollee_MedicareB	ok	3.6s	Count Of Medicare Enrollee: Medicare B
+Count_MortalityEvent_AIDS	ok	4.0s	Count of Mortality Event: AIDS
+Count_MortalityEvent_AccidentalDrowningAndSubmersion	ok	81.1s	Count Of Mortality Event: Accidental Drowning And Submersion
+Count_MortalityEvent_AccidentalExposureToSmokeFireAndFlames	ok	4.1s	Count Of Mortality Event: Accidental Exposure To Smoke Fire And Flames
+Count_MortalityEvent_AccidentalPoisoningAndExposureToNoxiousSubstances	ok	4.7s	Count Of Mortality Event: Accidental Poisoning And Exposure To Noxious Substances
+Count_MortalityEvent_Accidents(UnintentionalInjuries)	ok	3.8s	Count Of Mortality Event: Accidents(Unintentional Injuries)
+Count_MortalityEvent_AcuteMyocardialInfarction	ok	4.7s	Count Of Mortality Event: Acute Myocardial Infarction
+Count_MortalityEvent_AcuteRheumaticFeverAndChronicRheumaticHeartDiseases	ok	9.6s	Count Of Mortality Event: Acute Rheumatic Fever And Chronic Rheumatic Heart Diseases
+Count_MortalityEvent_AlcoholicLiverDisease	ok	5.6s	Count Of Mortality Event: Alcoholic Liver Disease
+Count_MortalityEvent_AllOtherAndUnspecifiedMalignantNeoplasms	ok	4.2s	Count Of Mortality Event: All Other And Unspecified Malignant Neoplasms
+Count_MortalityEvent_AllOtherDiseases(Residual)	ok	4.1s	Count Of Mortality Event: All Other Diseases(Residual)
+Count_MortalityEvent_AllOtherFormsOfChronicIschemicHeartDisease	ok	4.0s	Count Of Mortality Event: All Other Forms Of Chronic Ischemic Heart Disease
+Count_MortalityEvent_AllOtherFormsOfHeartDisease	ok	4.7s	Count Of Mortality Event: All Other Forms Of Heart Disease
+Count_MortalityEvent_AlzheimersDisease	ok	3.8s	Count Of Mortality Event: Alzheimers Disease
+Count_MortalityEvent_AorticAneurysmAndDissection	ok	3.8s	Count Of Mortality Event: Aortic Aneurysm And Dissection
+Count_MortalityEvent_Assault(Homicide)	ok	3.9s	Count of Mortality Event: Assault(Homicide)
+Count_MortalityEvent_Assault(Homicide)ByDischargeOfFirearms	ok	3.9s	Count Of Mortality Event: Assault(Homicide)By Discharge Of Firearms
+Count_MortalityEvent_Assault(Homicide)ByOtherAndUnspecifiedMeansAndTheirSequelae	ok	3.9s	Count Of Mortality Event: Assault(Homicide)By Other And Unspecified Means And Their Sequelae
+Count_MortalityEvent_Asthma	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Asthma
+Count_MortalityEvent_Atherosclerosis	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Atherosclerosis
+Count_MortalityEvent_AtheroscleroticCardiovascularDiseaseSoDescribed	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Atherosclerotic Cardiovascular Disease So Described
+Count_MortalityEvent_CerebrovascularDiseases	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Cerebrovascular Diseases
+Count_MortalityEvent_CertainOtherIntestinalInfections	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Certain Other Intestinal Infections
+Count_MortalityEvent_CholelithiasisAndOtherDisordersOfGallbladder	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Cholelithiasis And Other Disorders Of Gallbladder
+Count_MortalityEvent_ChronicGlomerulonephritisNephritisAndNephritisNotSpecifiedAsAcuteOrChronicAndRenalSclerosisUnspecified	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Chronic Glomerulonephritis Nephritis And Nephritis Not Specified As Acute Or Chronic And Renal
+Count_MortalityEvent_ChronicLiverDiseaseAndCirrhosis	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Chronic Liver Disease And Cirrhosis
+Count_MortalityEvent_ChronicLowerRespiratoryDiseases	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Chronic Lower Respiratory Diseases
+Count_MortalityEvent_ComplicationsOfMedicalAndSurgicalCare	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Complications Of Medical And Surgical Care
+Count_MortalityEvent_DiabetesMellitus	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Diabetes Mellitus
+Count_MortalityEvent_DiseasesOfHeart	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Diseases Of Heart
+Count_MortalityEvent_Emphysema	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Emphysema
+Count_MortalityEvent_EnterocolitisDueToClostridiumDifficile	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Enterocolitis Due To Clostridium Difficile
+Count_MortalityEvent_Essential(Primary)HypertensionAndHypertensiveRenalDisease	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Essential(Primary)Hypertension And Hypertensive Renal Disease
+Count_MortalityEvent_EventsOfUndeterminedIntent	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Events Of Undetermined Intent
+Count_MortalityEvent_Falls	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Falls
+Count_MortalityEvent_HeartFailure	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Heart Failure
+Count_MortalityEvent_Hernia	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Hernia
+Count_MortalityEvent_HypertensiveHeartAndRenalDisease	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Hypertensive Heart And Renal Disease
+Count_MortalityEvent_HypertensiveHeartDisease	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Hypertensive Heart Disease
+Count_MortalityEvent_InSituNeoplasmsBenignNeoplasmsAndNeoplasmsOfUncertainOrUnknownBehavior	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: In Situ Neoplasms Benign Neoplasms And Neoplasms Of Uncertain Or Unknown Behavior
+Count_MortalityEvent_Influenza	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Influenza
+Count_MortalityEvent_InfluenzaAndPneumonia	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Influenza And Pneumonia
+Count_MortalityEvent_IntentionalSelf-Harm(Suicide)ByDischargeOfFirearms	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Intentional Self-Harm(Suicide)By Discharge Of Firearms
+Count_MortalityEvent_IntentionalSelf-Harm(Suicide)ByOtherAndUnspecifiedMeansAndTheirSequelae	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Intentional Self-Harm(Suicide)By Other And Unspecified Means And Their Sequelae
+Count_MortalityEvent_IschemicHeartDiseases	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Ischemic Heart Diseases
+Count_MortalityEvent_Leukemia	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Leukemia
+Count_MortalityEvent_MalignantMelanomaOfSkin	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Malignant Melanoma Of Skin
+Count_MortalityEvent_MalignantNeoplasmOfBladder	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Bladder
+Count_MortalityEvent_MalignantNeoplasmOfBreast	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Breast
+Count_MortalityEvent_MalignantNeoplasmOfCervixUteri	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Cervix Uteri
+Count_MortalityEvent_MalignantNeoplasmOfEsophagus	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Esophagus
+Count_MortalityEvent_MalignantNeoplasmOfLarynx	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Larynx
+Count_MortalityEvent_MalignantNeoplasmOfOvary	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Ovary
+Count_MortalityEvent_MalignantNeoplasmOfPancreas	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Pancreas
+Count_MortalityEvent_MalignantNeoplasmOfProstate	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Prostate
+Count_MortalityEvent_MalignantNeoplasmOfStomach	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasm Of Stomach
+Count_MortalityEvent_MalignantNeoplasmsOfColonRectumAndAnus	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Colon Rectum And Anus
+Count_MortalityEvent_MalignantNeoplasmsOfCorpusUteriAndUterusPartUnspecified	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Corpus Uteri And Uterus Part Unspecified
+Count_MortalityEvent_MalignantNeoplasmsOfKidneyAndRenalPelvis	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Kidney And Renal Pelvis
+Count_MortalityEvent_MalignantNeoplasmsOfLipOralCavityAndPharynx	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Lip Oral Cavity And Pharynx
+Count_MortalityEvent_MalignantNeoplasmsOfLiverAndIntrahepaticBileDucts	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Liver And Intrahepatic Bile Ducts
+Count_MortalityEvent_MalignantNeoplasmsOfLymphoidHematopoieticAndRelatedTissue	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Lymphoid Hematopoietic And Related Tissue
+Count_MortalityEvent_MalignantNeoplasmsOfMeningesBrainAndOtherPartsOfCentralNervousSystem	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malignant Neoplasms Of Meninges Brain And Other Parts Of Central Nervous System
+Count_MortalityEvent_MalignantNeoplasmsOfTracheaBronchusAndLung	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Malignant Neoplasms Of Trachea Bronchus And Lung
+Count_MortalityEvent_Malnutrition	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Malnutrition
+Count_MortalityEvent_MotorVehicleAccidents	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Motor Vehicle Accidents
+Count_MortalityEvent_MultipleMyelomaAndImmunoproliferativeNeoplasms	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Multiple Myeloma And Immunoproliferative Neoplasms
+Count_MortalityEvent_NephritisNephroticSyndromeAndNephrosis	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Nephritis Nephrotic Syndrome And Nephrosis
+Count_MortalityEvent_Non-HodgkinsLymphoma	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Non-Hodgkins Lymphoma
+Count_MortalityEvent_NontransportAccidents	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Nontransport Accidents
+Count_MortalityEvent_NutritionalDeficiencies	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Nutritional Deficiencies
+Count_MortalityEvent_OtherAcuteIschemicHeartDiseases	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Acute Ischemic Heart Diseases
+Count_MortalityEvent_OtherAndUnspecifiedEventsOfUndeterminedIntentAndTheirSequelae	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other And Unspecified Events Of Undetermined Intent And Their Sequelae
+Count_MortalityEvent_OtherAndUnspecifiedNontransportAccidentsAndTheirSequelae	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other And Unspecified Nontransport Accidents And Their Sequelae
+Count_MortalityEvent_OtherChronicLiverDiseaseAndCirrhosis	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Chronic Liver Disease And Cirrhosis
+Count_MortalityEvent_OtherChronicLowerRespiratoryDiseases	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Chronic Lower Respiratory Diseases
+Count_MortalityEvent_OtherDiseasesOfArteriesArteriolesAndCapillaries	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Diseases Of Arteries Arterioles And Capillaries
+Count_MortalityEvent_OtherDiseasesOfCirculatorySystem	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Diseases Of Circulatory System
+Count_MortalityEvent_OtherDiseasesOfRespiratorySystem	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Diseases Of Respiratory System
+Count_MortalityEvent_OtherDisordersOfCirculatorySystem	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Disorders Of Circulatory System
+Count_MortalityEvent_OtherFormsOfChronicIschemicHeartDisease	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count Of Mortality Event: Other Forms Of Chronic Ischemic Heart Disease
+Count_MortalityEvent_OtherHeartDiseases	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Other Heart Diseases
+Count_MortalityEvent_ParkinsonsDisease	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Parkinsons Disease
+Count_MortalityEvent_PepticUlcer	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Peptic Ulcer
+Count_MortalityEvent_Pneumonia	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Pneumonia
+Count_MortalityEvent_PneumonitisDueToSolidsAndLiquids	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Pneumonitis Due To Solids And Liquids
+Count_MortalityEvent_RenalFailure	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Renal Failure
+Count_MortalityEvent_Septicemia	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Septicemia
+Count_MortalityEvent_Suicide	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Count of Mortality Event: Suicide
+Count_MortalityEvent_TransportAccidents	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Transport Accidents
+Count_MortalityEvent_VehicleCrashIncident	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of mortality event in vehicle crash incident
+Count_MortalityEvent_ViralHepatitis	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Viral Hepatitis
+Count_MortalityEvent_WaterAirAndSpaceAndOtherAndUnspecifiedTransportAccidentsAndTheirSequelae	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Mortality Event: Water Air And Space And Other And Unspecified Transport Accidents And Their Sequelae
+Count_Person_AbovePovertyLevelInThePast12Months	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Above Poverty Level Status in Past Year
+Count_Person_AmbulatoryDifficulty	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Ambulatory Difficulty
+Count_Person_AmericanIndianAndAlaskaNativeAlone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population American Indian or Alaska Native Alone (Person American Indian And Alaska Native Alone)
+Count_Person_AmericanIndianAndAlaskaNativeAloneOrInCombinationWithOneOrMoreOtherRaces	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population American Indian and Alaska Native, Monoracial/Multiracial
+Count_Person_AmericanIndianOrAlaskaNative	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: American Indian Or Alaska Native
+Count_Person_AmericanIndianOrAlaskaNativeAlone	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Population American Indian or Alaska Native Alone (Person American Indian Or Alaska Native Alone)
+Count_Person_AsianAlone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Asian Alone
+Count_Person_AsianAloneOrInCombinationWithOneOrMoreOtherRaces	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Asian, Monoracial/Multiracial
+Count_Person_AsianOrPacificIslander	ok	5.1s	Population Asian or Pacific Islander
+Count_Person_BachelorOfArtsHumanitiesAndOtherMajor	ok	4.1s	Population: Years 25 Onwards, Arts Humanities And Other Major, Bachelors Degree Or Higher
+Count_Person_BachelorOfBusinessMajor	ok	5.3s	Population: Years 25 Onwards, Business Major, Bachelors Degree Or Higher
+Count_Person_BachelorOfEducationMajor	ok	6.0s	Population: Years 25 Onwards, Education Major, Bachelors Degree Or Higher
+Count_Person_BachelorOfScienceAndEngineeringMajor	ok	5.2s	Population: Years 25 Onwards, Science And Engineering Major, Bachelors Degree Or Higher
+Count_Person_BachelorOfScienceAndEngineeringRelatedMajor	ok	4.3s	Population: Years 25 Onwards, Science And Engineering Related Major, Bachelors Degree Or Higher
+Count_Person_BelowPovertyLevelInThePast12Months	ok	4.4s	Population Below Poverty Level Status in Past Year
+Count_Person_BlackOrAfricanAmericanAlone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Black Monoracial Population
+Count_Person_BlackOrAfricanAmericanAloneOrInCombinationWithOneOrMoreOtherRaces	ok	6.5s	Black Population, Monoracial/Multiracial
+Count_Person_BornInOtherStateInTheUnitedStates	ok	3.8s	Population: Born In Other State In The United States
+Count_Person_BornInStateOfResidence	ok	4.2s	Population: Born In State Of Residence
+Count_Person_CognitiveDifficulty	ok	3.8s	Population With Cognitive Difficulty
+Count_Person_DateOfEntry2000OrEarlier	ok	5.3s	Population: Date Upto 2000, USC Foreign Born
+Count_Person_DateOfEntry2000To2009	ok	3.6s	Population: Date 2000 To 2009, USC Foreign Born
+Count_Person_DateOfEntry2010OrLater	ok	3.6s	Population: Date 2010 Onwards, USC Foreign Born
+Count_Person_DetailedEnrolledInCollegeUndergraduateYears	ok	3.8s	Population: Years 3 Onwards, Enrolled In College Undergraduate Years, Enrolled In School (Person Detailed Enrolled In Co
+Count_Person_DetailedEnrolledInGrade1	ok	3.7s	Population: Years 3 Onwards, Enrolled In Grade 1, Enrolled In School
+Count_Person_DetailedEnrolledInGrade10	ok	3.6s	Population: Years 3 Onwards, Enrolled In Grade 10, Enrolled In School
+Count_Person_DetailedEnrolledInGrade11	ok	3.5s	Population: Years 3 Onwards, Enrolled In Grade 11, Enrolled In School
+Count_Person_DetailedEnrolledInGrade12	ok	3.5s	Population: Years 3 Onwards, Enrolled In Grade 12, Enrolled In School
+Count_Person_DetailedEnrolledInGrade2	ok	3.5s	Population: Years 3 Onwards, Enrolled In Grade 2, Enrolled In School
+Count_Person_DetailedEnrolledInGrade3	ok	6.0s	Population: Years 3 Onwards, Enrolled In Grade 3, Enrolled In School
+Count_Person_DetailedEnrolledInGrade4	ok	3.7s	Population: Years 3 Onwards, Enrolled In Grade 4, Enrolled In School
+Count_Person_DetailedEnrolledInGrade5	ok	3.6s	Population: Years 3 Onwards, Enrolled In Grade 5, Enrolled In School
+Count_Person_DetailedEnrolledInGrade6	ok	4.7s	Population: Years 3 Onwards, Enrolled In Grade 6, Enrolled In School
+Count_Person_DetailedEnrolledInGrade7	ok	3.6s	Population: Years 3 Onwards, Enrolled In Grade 7, Enrolled In School
+Count_Person_DetailedEnrolledInGrade8	ok	6.2s	Population: Years 3 Onwards, Enrolled In Grade 8, Enrolled In School
+Count_Person_DetailedEnrolledInGrade9	ok	3.7s	Population: Years 3 Onwards, Enrolled In Grade 9, Enrolled In School
+Count_Person_DetailedEnrolledInKindergarten	ok	5.0s	Population: Years 3 Onwards, Enrolled In Kindergarten, Enrolled In School (Person Detailed Enrolled In Kindergarten)
+Count_Person_DetailedEnrolledInNurserySchoolPreschool	ok	4.7s	Population: Years 3 Onwards, Enrolled In Nursery School Preschool, Enrolled In School (Person Detailed Enrolled In Nurse
+Count_Person_DetailedGraduateOrProfessionalSchool	ok	7.1s	Population: Years 3 Onwards, Graduate Or Professional School, Enrolled In School (Person Detailed Graduate Or Profession
+Count_Person_DetailedHighSchool	ok	5.3s	High School Students
+Count_Person_DetailedMiddleSchool	ok	5.6s	Middle School Students
+Count_Person_DetailedPrimarySchool	ok	6.2s	Elementary School Students
+Count_Person_DidNotWork	ok	9.4s	Population: Years 16 To 64, Did Not Work
+Count_Person_Divorced	ok	2.9s	Divorced Population
+Count_Person_DivorcedOrSeparated	ok	3.7s	Population: Years 15 Onwards, Divorced Or Separated
+Count_Person_EducationalAttainment10ThGrade	ok	8.1s	Population: Years 25 Onwards, 10 Th Grade
+Count_Person_EducationalAttainment11ThGrade	ok	7.2s	Population: Years 25 Onwards, 11 Th Grade
+Count_Person_EducationalAttainment12ThGradeNoDiploma	ok	4.5s	Population: Years 25 Onwards, 12 Th Grade No Diploma
+Count_Person_EducationalAttainment1StGrade	ok	11.9s	Population: Years 25 Onwards, 1 St Grade
+Count_Person_EducationalAttainment2NdGrade	ok	48.0s	Population: Years 25 Onwards, 2 Nd Grade
+Count_Person_EducationalAttainment3RdGrade	ok	3.7s	Population: Years 25 Onwards, 3 Rd Grade
+Count_Person_EducationalAttainment4ThGrade	ok	3.5s	Population: Years 25 Onwards, 4 Th Grade
+Count_Person_EducationalAttainment5ThGrade	ok	3.9s	Population: Years 25 Onwards, 5 Th Grade
+Count_Person_EducationalAttainment6ThGrade	ok	3.7s	Population: Years 25 Onwards, 6 Th Grade
+Count_Person_EducationalAttainment7ThGrade	ok	3.7s	Population: Years 25 Onwards, 7 Th Grade
+Count_Person_EducationalAttainment8ThGrade	ok	3.6s	Population: Years 25 Onwards, 8 Th Grade
+Count_Person_EducationalAttainment9ThGrade	ok	3.6s	Population: Years 25 Onwards, 9 Th Grade
+Count_Person_EducationalAttainmentAssociatesDegree	ok	3.6s	Population: Years 25 Onwards, Associates Degree
+Count_Person_EducationalAttainmentBachelorsDegree	ok	3.5s	Population With a Bachelor's Degree
+Count_Person_EducationalAttainmentBachelorsDegreeOrHigher	ok	73.2s	Population: Years 25 Onwards, Bachelors Degree Or Higher
+Count_Person_EducationalAttainmentDoctorateDegree	ok	6.5s	Population With a Doctorate Degree
+Count_Person_EducationalAttainmentGedOrAlternativeCredential	ok	4.0s	Population: Years 25 Onwards, Ged Or Alternative Credential
+Count_Person_EducationalAttainmentGraduateOrProfessionalDegree	ok	4.2s	Population: Years 25 Onwards, Graduate Or Professional Degree
+Count_Person_EducationalAttainmentHighSchoolGraduateIncludesEquivalency	ok	4.5s	Population: Years 25 Onwards, High School Graduate Includes Equivalency
+Count_Person_EducationalAttainmentHighSchoolGraduateOrHigher	ok	4.0s	Population: Years 25 Onwards, High School Graduate Or Higher
+Count_Person_EducationalAttainmentKindergarten	ok	4.0s	Population: Years 25 Onwards, Kindergarten
+Count_Person_EducationalAttainmentLessThanHighSchoolGraduate	fail	Could not draw this chartThe source took too long to answer.Try againTechnical details (copy them if you report the problem)when: 2026-12-11T23:50:24.729Z page:	Population: Years 25 Onwards, Less Than High School Graduate
+Count_Person_EducationalAttainmentMastersDegree	ok	17.7s	Population With a Master's Degree
+Count_Person_EducationalAttainmentNoSchoolingCompleted	ok	4.8s	Population Who Completed No Schooling
+Count_Person_EducationalAttainmentNurserySchool	ok	5.9s	Population: Years 25 Onwards, Nursery School
+Count_Person_EducationalAttainmentPrimarySchool	ok	3.7s	Population: Years 25 Onwards, Primary School
+Count_Person_EducationalAttainmentProfessionalSchoolDegree	ok	5.7s	Population: Years 25 Onwards, Professional School Degree
+Count_Person_EducationalAttainmentRegularHighSchoolDiploma	ok	4.0s	Population With a Regular High School Diploma
+Count_Person_EducationalAttainmentSomeCollege1OrMoreYearsNoDegree	ok	4.9s	Population: Years 25 Onwards, Some College 1 Or More Years No Degree
+Count_Person_EducationalAttainmentSomeCollegeLessThan1Year	ok	6.4s	Population: Years 25 Onwards, Some College Less Than 1 Year
+Count_Person_EducationalAttainmentSomeCollegeOrAssociatesDegree	ok	10.0s	Population: Years 25 Onwards, Some College Or Associates Degree
+Count_Person_Employed	ok	2.9s	Population With Current Employment
+Count_Person_EnrolledInCollegeOrGraduateSchool	ok	30.5s	Population: Years 3 Onwards, Enrolled In College Or Graduate School
+Count_Person_EnrolledInCollegeUndergraduateYears	ok	5.9s	Population: Years 3 Onwards, Enrolled In College Undergraduate Years, Enrolled In School (Person Enrolled In College Und
+Count_Person_EnrolledInGrade1ToGrade4	ok	4.7s	Population: Years 3 Onwards, Enrolled In Grade 1 To Grade 4, Enrolled In School
+Count_Person_EnrolledInGrade5ToGrade8	ok	6.7s	Population: Years 3 Onwards, Enrolled In Grade 5 To Grade 8, Enrolled In School
+Count_Person_EnrolledInGrade9ToGrade12	ok	4.6s	Population: Years 3 Onwards, Enrolled In Grade 9 To Grade 12, Enrolled In School
+Count_Person_EnrolledInKindergarten	ok	3.6s	Population: Years 3 Onwards, Enrolled In Kindergarten, Enrolled In School (Person Enrolled In Kindergarten)
+Count_Person_EnrolledInNurserySchoolPreschool	ok	12.9s	Population: Years 3 Onwards, Enrolled In Nursery School Preschool, Enrolled In School (Person Enrolled In Nursery School
+Count_Person_EnrolledInSchool	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Currently Enrolled in School
+Count_Person_Female	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Female population
+Count_Person_ForeignBorn	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Foreign Born
+Count_Person_FullTimeYearRoundWorker	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, USC Full Time Year Round Worker
+Count_Person_GraduateOrProfessionalSchool	ok	4.0s	Population: Years 3 Onwards, Graduate Or Professional School, Enrolled In School (Person Graduate Or Professional School
+Count_Person_HearingDifficulty	ok	5.7s	Population With Hearing Difficulties
+Count_Person_HispanicOrLatino	ok	2.9s	Hispanic Population
+Count_Person_InArmedForces	ok	4.0s	Population: Years 16 Onwards, In Armed Forces, BLS In Labor Force
+Count_Person_InLaborForce	ok	7.1s	Population in the Labor Force
+Count_Person_IncomeOf10000To14999USDollar	ok	3.7s	Population With an Income Between $10,000 and $14,999
+Count_Person_IncomeOf15000To24999USDollar	ok	3.6s	Population With an Income Between $15,000 and $24,999
+Count_Person_IncomeOf25000To34999USDollar	ok	3.6s	Population With an Income Between $25,000 and $34,999
+Count_Person_IncomeOf35000To49999USDollar	ok	3.6s	Population With an Income Between $35,000 and $49,999
+Count_Person_IncomeOf50000To64999USDollar	ok	3.6s	Population With an Income Between $50,000 and $64,999
+Count_Person_IncomeOf65000To74999USDollar	ok	3.7s	Population With an Income Between $65,000 and $74,999
+Count_Person_IncomeOf75000OrMoreUSDollar	ok	3.6s	Population With an Income of $75,000 or More
+Count_Person_IncomeOfUpto9999USDollar	ok	3.6s	Population With an Income of Up to $9,999
+Count_Person_IndependentLivingDifficulty	ok	3.6s	Population With Independent Living Difficulty
+Count_Person_Male	ok	4.5s	Male population
+Count_Person_MarriedAndNotSeparated	ok	4.0s	Married Population Who Are Not Separated
+Count_Person_NAICSAgricultureForestryFishingHuntingMiningQuarryingOilGasExtraction	ok	3.6s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/11&NAICS/21
+Count_Person_NAICSArtsEntertainmentRecreationAccommodationFoodServices	ok	3.7s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/71-72
+Count_Person_NAICSConstruction	ok	3.7s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/23
+Count_Person_NAICSEducationalServicesHealthCareSocialAssistance	ok	9.2s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/61-62
+Count_Person_NAICSFinanceInsuranceRealEstateRentalLeasing	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/52-53
+Count_Person_NAICSInformation	ok	32.9s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/51
+Count_Person_NAICSManufacturing	ok	3.8s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/33
+Count_Person_NAICSOtherServices	ok	3.8s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/81
+Count_Person_NAICSProfessionalScientificTechnicalServicesManagementOfCompaniesEnterprisesAdministrativeSupportWasteManagementRemediationServices	ok	3.9s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/54-56
+Count_Person_NAICSPublicAdministration	ok	4.1s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/92
+Count_Person_NAICSRetailTrade	ok	3.8s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/44-45
+Count_Person_NAICSTransportationWarehousingUtilities	ok	3.6s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/48-49 22
+Count_Person_NAICSWholesaleTrade	ok	3.7s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/42
+Count_Person_Native	ok	3.7s	Population: Native
+Count_Person_NativeBornOutsideTheUnitedStates	ok	3.9s	Population: Native Born Outside The United States
+Count_Person_NativeHawaiianAndOtherPacificIslanderAlone	ok	4.3s	Population of Native Hawaiian and Other Pacific Islander Alone
+Count_Person_NativeHawaiianAndOtherPacificIslanderAloneOrInCombinationWithOneOrMoreOtherRaces	ok	3.9s	Population of Native Hawaiian and Other Pacific Islander, Monoracial/Multiracial
+Count_Person_NativeHawaiianOrOtherPacificIslanderAlone	ok	3.9s	Population of Native Hawaiian or Other Pacific Islander Alone
+Count_Person_NeverMarried	ok	4.0s	Population Who Have Never Been Married
+Count_Person_NoHealthInsurance	ok	4.2s	Population Without Health Insurance
+Count_Person_Nonveteran	ok	3.7s	Population: Years 18 Onwards, Civilian, Nonveteran
+Count_Person_NotAUSCitizen	ok	3.7s	Population Who Are Not US Citizens
+Count_Person_NotEnrolledInSchool	ok	3.6s	Population Not Currently Enrolled in School
+Count_Person_NotHispanicOrLatino	ok	3.9s	Non Hispanic Population
+Count_Person_NotInLaborForce	ok	3.7s	Population: Years 16 Onwards, BLS Not In Labor Force
+Count_Person_NotWorkedFullTime	ok	3.9s	Population: Years 16 Onwards, Female, USC Not Worked Full Time
+Count_Person_NowMarried	ok	3.7s	Population: Years 15 Onwards, Female, Now Married
+Count_Person_OneRace	ok	4.0s	Monoracial Population
+Count_Person_PerArea	ok	3.7s	Population Density
+Count_Person_PlaceOfBirthAsia	ok	3.9s	Population: USC Foreign Born, Asia
+Count_Person_PlaceOfBirthEurope	ok	3.6s	Population: USC Foreign Born, Europe
+Count_Person_PlaceOfBirthLatinAmerica	ok	3.7s	Population: USC Foreign Born, Latin America
+Count_Person_PovertyStatusDetermined	ok	2.8s	Population With Poverty Status Determined
+Count_Person_SOCManagementBusinessScienceArtsOccupation	ok	4.1s	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-1
+Count_Person_SOCNaturalResourcesConstructionMaintenanceOccupation	fail	TimeoutError: Page.wait_for_function: Timeout 120000ms exceeded.	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-4
+Count_Person_SOCProductionTransportationMaterialMovingOccupation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-5
+Count_Person_SOCSalesOfficeOccupation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-3
+Count_Person_SOCServiceOccupation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-2
+Count_Person_SelfCareDifficulty	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Self Care Difficulty
+Count_Person_Separated	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Who Are Married but Separated
+Count_Person_SomeOtherRaceAlone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Identifying as Some Other Race Alone
+Count_Person_SpeakEnglishNotAtAll	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Speak English Not At All, Years 5 Onwards, Language Other Than English
+Count_Person_SpeakEnglishNotWell	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Speak English Not Well, Years 5 Onwards, Language Other Than English
+Count_Person_SpeakEnglishWell	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Speak English Well, Years 5 Onwards, Language Other Than English
+Count_Person_TwoOrMoreRaces	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Multiracial Population
+Count_Person_USCitizenBornAbroadOfAmericanParents	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	US Citizens Born Abroad to American Parents
+Count_Person_USCitizenBornInPuertoRicoOrUSIslandAreas	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: US Citizen Born In Puerto Rico Or US Island Areas
+Count_Person_USCitizenBornInTheUnitedStates	ok	2.8s	US Citizens Born in the United States
+Count_Person_USCitizenByNaturalization	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	US Citizens by Naturalization
+Count_Person_Unemployed	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: BLS Unemployed
+Count_Person_Upto14Years	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years Upto 14
+Count_Person_Upto4Years	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Aged Below 4
+Count_Person_Upto5Years	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years Upto 5
+Count_Person_Upto64Years	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years Upto 64
+Count_Person_Upto9Years	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years Upto 9
+Count_Person_Veteran	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 18 Onwards, Civilian, Veteran
+Count_Person_VisionDifficulty	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Vision Difficulty
+Count_Person_WhiteAlone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	White Monoracial Population
+Count_Person_WhiteAloneNotHispanicOrLatino	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	White Hispanic Monoracial Population
+Count_Person_WhiteAloneOrInCombinationWithOneOrMoreOtherRaces	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	White Population, Monoracial/Multiracial
+Count_Person_Widowed	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Widowed Population
+Count_Person_WithDirectPurchaseHealthInsuranceOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Only Direct Purchasers of Health Insurance
+Count_Person_WithEmployerBasedHealthInsuranceOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only Employer-Based Health Insurance
+Count_Person_WithHealthInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Health Insurance
+Count_Person_WithMedicaidOrMeansTestedPublicCoverageOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only Medicaid or Means-Tested Public Coverage
+Count_Person_WithMedicareCoverageOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only Medicare Coverage
+Count_Person_WithPrivateHealthInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Private Health Insurance
+Count_Person_WithPrivateHealthInsuranceOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only Private Health Insurance
+Count_Person_WithPublicHealthInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Public Health Insurance
+Count_Person_WithPublicHealthInsuranceOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only Public Health Insurance
+Count_Person_WithTricareMilitaryHealthCoverageOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only TRICARE Military Health Coverage
+Count_Person_WithVAHealthCareOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population With Only VA Health Care
+Count_Person_WorkPerWeek15To34Hour	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Hour 15 To 34, Worked In The Past 12 Months
+Count_Person_WorkPerWeek1To14Hour	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Hour 1 To 14, Worked In The Past 12 Months
+Count_Person_WorkPerWeek35OrMoreHour	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Hour 35 Onwards, Worked In The Past 12 Months
+Count_Person_WorkPerYear14To26Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 14 To 26, Worked In The Past 12 Months
+Count_Person_WorkPerYear1To13Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 1 To 13, Worked In The Past 12 Months
+Count_Person_WorkPerYear27To39Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 27 To 39, Worked In The Past 12 Months
+Count_Person_WorkPerYear40To47Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 40 To 47, Worked In The Past 12 Months
+Count_Person_WorkPerYear48To49Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 48 To 49, Worked In The Past 12 Months
+Count_Person_WorkPerYear50To52Week	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 To 64, Week 50 To 52, Worked In The Past 12 Months
+Count_Person_WorkedFullTime	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 16 Onwards, Male, USC Worked Full Time
+Count_Person_Years5To14	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years 5 To 14
+Count_Person_YearsUpto1	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population: Years Upto 1
+Count_UnemploymentInsuranceClaim_ShortTimeCompensation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Unemployment Insurance Claim: Short Time Compensation
+Count_UnemploymentInsuranceClaim_StateUnemploymentInsurance	ok	2.8s	State Unemployment Insurance Claims
+Count_UnemploymentInsuranceClaim_UCFENoStateUnemploymentInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Unemployment Insurance Claim: UCFE No State Unemployment Insurance
+Count_UnemploymentInsuranceClaim_UCXOnly	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of Unemployment Insurance Claim: UCX Only
+Count_VehicleCrashIncident_BlowingSandOrSoilOrDirt	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where blowing sand or soil or dirt atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_Cloudy	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where cloudy atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_CountyRoad	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on county road
+Count_VehicleCrashIncident_Dark	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents in the dark
+Count_VehicleCrashIncident_DarkButLighted	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents in the dark with some light
+Count_VehicleCrashIncident_Dawn	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where dawn level of light at the time of the crash
+Count_VehicleCrashIncident_Daylight	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents in daylight
+Count_VehicleCrashIncident_Dusk	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where dusk level of light at the time of the crash
+Count_VehicleCrashIncident_FogOrSmokeOrSmog	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where fog or smoke or smog atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_FourWayIntersection	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where road intersection type is four way intersection
+Count_VehicleCrashIncident_GoreRoad	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on gore road
+Count_VehicleCrashIncident_IndianReservation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on indian reservation
+Count_VehicleCrashIncident_InterstateRoad	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on interstate road
+Count_VehicleCrashIncident_LocalStreet	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on local street
+Count_VehicleCrashIncident_LocalStreetMunicipality	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on local street municipality
+Count_VehicleCrashIncident_LocalStreetTownship	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on local street township
+Count_VehicleCrashIncident_MilitaryJurisdiction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on military trafficway
+Count_VehicleCrashIncident_NHTSAOtherJurisdiction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on other location (Vehicle Crash Incident NHTSA Other Jurisdiction)
+Count_VehicleCrashIncident_NHTSAOtherLocation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on other location (Vehicle Crash Incident NHTSA Other Location)
+Count_VehicleCrashIncident_NHTSAOtherUSRoute	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on other US route
+Count_VehicleCrashIncident_NHTSAOtherWeatherCondition	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where other atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NHTSAUnknownJurisdiction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on unknown location (Vehicle Crash Incident NHTSA Unknown Jurisdiction)
+Count_VehicleCrashIncident_NHTSAUnknownLightLevel	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where unknown level of light at the time of the crash
+Count_VehicleCrashIncident_NHTSAUnknownLocation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on unknown location (Vehicle Crash Incident NHTSA Unknown Location)
+Count_VehicleCrashIncident_NHTSAUnknownLocationType	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incident at unknown location type
+Count_VehicleCrashIncident_NHTSAUnknownWeather	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where unknown atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NHTSAWeatherNotReported	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where not reported atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NationalHighway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents occurred on national highway
+Count_VehicleCrashIncident_NationalParkService	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on national park service trafficway
+Count_VehicleCrashIncident_NoAdverseWeatherCondition	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where no adverse atmospheric condition existed at the time of the crash
+Count_VehicleCrashIncident_NoSpecialJurisdiction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on no special jurisdiction
+Count_VehicleCrashIncident_NotAWorkZone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents in no work zone
+Count_VehicleCrashIncident_NotAnIntersection	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where road intersection type is not an intersection
+Count_VehicleCrashIncident_NotOnNationalHighway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents occurred not on national highway
+Count_VehicleCrashIncident_OffRoadway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents off roadway
+Count_VehicleCrashIncident_OnMedian	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on median
+Count_VehicleCrashIncident_OnRoadside	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on roadside
+Count_VehicleCrashIncident_OnRoadway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on roadway
+Count_VehicleCrashIncident_OnShoulder	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on shoulder
+Count_VehicleCrashIncident_OtherStateRoute	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on other state route
+Count_VehicleCrashIncident_OutsideRightOfWay	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on outside right of way
+Count_VehicleCrashIncident_ParkingLane	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents in parking lane
+Count_VehicleCrashIncident_RainOrMist	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where rain or mist atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_RoadSeparator	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on road separator
+Count_VehicleCrashIncident_Roundabout	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where road intersection type is round about
+Count_VehicleCrashIncident_SevereCrosswind	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where severe crosswind atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_SleetOrHail	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where sleet or hail atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_Snow	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where snow atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_StateHighway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on state highway
+Count_VehicleCrashIncident_TIntersection	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where road intersection type is T-intersection
+Count_VehicleCrashIncident_USHighway	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents on US highway
+Count_VehicleCrashIncident_UnknownLight	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where unknown light level of light at the time of the crash
+Count_VehicleCrashIncident_YIntersection	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count of crash incidents where road intersection type is Y-intersection
+Count_Worker_NAICSAccommodationFoodServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Accommodation and Food Services Industry
+Count_Worker_NAICSAdministrativeSupportWasteManagementRemediationServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Administrative and Support and Waste Management Services Industry
+Count_Worker_NAICSAgricultureForestryFishingHunting	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Agriculture, Forestry, Fishing, and Hunting Industry
+Count_Worker_NAICSArtsEntertainmentRecreation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Arts, Entertainment, and Recreation Industry
+Count_Worker_NAICSConstruction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Construction Industry
+Count_Worker_NAICSEducationalServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Educational Services Industry
+Count_Worker_NAICSFinanceInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Finance and Insurance Industry
+Count_Worker_NAICSGoodsProducing	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of BLS Worker: NAICS/101
+Count_Worker_NAICSHealthCareSocialAssistance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Health Care and Social Assistance Industry
+Count_Worker_NAICSInformation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Information Industry
+Count_Worker_NAICSManagementOfCompaniesEnterprises	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Management of Companies and Enterprises Industry
+Count_Worker_NAICSMiningQuarryingOilGasExtraction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in the Mining, Quarrying, and Oil and Gas Extraction Industry
+Count_Worker_NAICSNonclassifiable	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Unclassified Workers
+Count_Worker_NAICSOtherServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Population Working in Other Services, Except Public Administration
+Count_Worker_NAICSProfessionalScientificTechnicalServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Professional, Scientific, and Technical Services Workers
+Count_Worker_NAICSPublicAdministration	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Public Administration Workers
+Count_Worker_NAICSRealEstateRentalLeasing	ok	2.8s	Real Estate and Rental and Leasing Workers
+Count_Worker_NAICSServiceProviding	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Count Of BLS Worker: NAICS/102
+Count_Worker_NAICSTotalAllIndustries	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Workers in All Industries
+Count_Worker_NAICSUtilities	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Utilities Workers
+Count_Worker_NAICSWholesaleTrade	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Wholesale Trade Workers
+LifeExpectancy_Person_Female	ok	2.9s	Female Life Expectancy
+LifeExpectancy_Person_Male	ok	2.8s	Male Life Expectancy
+MarketValue_Farm_AgriculturalProducts	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Market Value of Agricultural Farms
+MarketValue_Farm_Crops	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Market Value of Farms Growing Crops
+MarketValue_Farm_LivestockAndPoultry	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Market Value of Livestock and Poultry on a Farm
+MarketValue_Farm_MachineryAndEquipment	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Market Value of Farm Machinery and Equipment
+Mean_Area_Farm	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Mean Area of Farm
+Mean_Expenses_Farm	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Mean Expenses of Farm
+Mean_Income_Household	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Average Income for Households
+Median_Area_Farm	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Median Area of Farm
+MonetaryValue_Farm_GovernmentPayment	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Monetary Value of Government Payments to Farms
+Monthly_Count_ElectricityConsumer	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Electricity Consumers in a Month
+Monthly_Generation_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Net generation, all fuels, all sectors, monthly
+Monthly_RetailSales_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail sales of electricity, all sectors, monthly
+Monthly_SalesRevenue_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Revenue from retail sales of electricity, all sectors, monthly
+NetMeasure_Income_Farm	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Farm Income Net Measure
+QuantitySold_FarmInventory_CattleAndCalves	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Quantity of Cattle and Calves Sold From Farms
+QuantitySold_FarmInventory_HogsAndPigs	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Quantity of Hogs and Pigs Sold From Farms
+Quarterly_Count_ElectricityConsumer	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Number of customer accounts, all sectors, quarterly
+Quarterly_Generation_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Net generation, all fuels, all sectors, quarterly
+Quarterly_RetailSales_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail sales of electricity, all sectors, quarterly
+Quarterly_SalesRevenue_Electricity	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Revenue from retail sales of electricity, all sectors, quarterly
+RegionalPriceParity_Product_BEAAllItems	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Regional price parity: all items
+RegionalPriceParity_Product_BEAGoods	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Regional price parity: goods
+RegionalPriceParity_Product_BEAServicesHousing	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Regional price parity: services - housing
+RegionalPriceParity_Product_BEAServicesOthers	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Regional price parity: services - other
+RegionalPriceParity_Product_BEAServicesUtilities	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Regional price parity: services - utilities
+RetailDrugDistribution_DrugDistribution_Alfentanil	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9737
+RetailDrugDistribution_DrugDistribution_Amobarbital	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/2125
+RetailDrugDistribution_DrugDistribution_Amphetamine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount of Amphetamine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Buprenorphine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9064
+RetailDrugDistribution_DrugDistribution_Butalbital	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/2165
+RetailDrugDistribution_DrugDistribution_Cocaine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9041 L
+RetailDrugDistribution_DrugDistribution_Codeine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount of Codeine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_DMethamphetamine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/1105 D
+RetailDrugDistribution_DrugDistribution_Dihydrocodeine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9120
+RetailDrugDistribution_DrugDistribution_Fentanyl	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9801
+RetailDrugDistribution_DrugDistribution_Hydrocodone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount of Hydrocodone Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Hydromorphone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9150
+RetailDrugDistribution_DrugDistribution_Levorphanol	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9220 L
+RetailDrugDistribution_DrugDistribution_Lisdexamfetamine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/1205
+RetailDrugDistribution_DrugDistribution_Methadone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9250 B
+RetailDrugDistribution_DrugDistribution_Methylphenidate	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/1724
+RetailDrugDistribution_DrugDistribution_Morphine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount of Morphine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Nabilone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/7379
+RetailDrugDistribution_DrugDistribution_Oxycodone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount of Oxycodone Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Oxymorphone	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9652
+RetailDrugDistribution_DrugDistribution_Pentobarbital	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/2270
+RetailDrugDistribution_DrugDistribution_Pethidine	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9230
+RetailDrugDistribution_DrugDistribution_PowderedOpium	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9639
+RetailDrugDistribution_DrugDistribution_Remifentanil	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9739
+RetailDrugDistribution_DrugDistribution_Secobarbital	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/2315
+RetailDrugDistribution_DrugDistribution_Sufentanil	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Retail Drug Distribution: Drug/dea/9740
+USStateQuarterlyIndustryGDP_NAICS_11	ok	2.8s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/11
+USStateQuarterlyIndustryGDP_NAICS_21	ok	2.8s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/21
+USStateQuarterlyIndustryGDP_NAICS_22	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/22
+USStateQuarterlyIndustryGDP_NAICS_23	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/23
+USStateQuarterlyIndustryGDP_NAICS_42	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/42
+USStateQuarterlyIndustryGDP_NAICS_51	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/51
+USStateQuarterlyIndustryGDP_NAICS_52	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/52
+USStateQuarterlyIndustryGDP_NAICS_53	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/53
+USStateQuarterlyIndustryGDP_NAICS_54	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/54
+USStateQuarterlyIndustryGDP_NAICS_55	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/55
+USStateQuarterlyIndustryGDP_NAICS_56	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/56
+USStateQuarterlyIndustryGDP_NAICS_61	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/61
+USStateQuarterlyIndustryGDP_NAICS_62	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/62
+USStateQuarterlyIndustryGDP_NAICS_71	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/71
+USStateQuarterlyIndustryGDP_NAICS_72	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/72
+USStateQuarterlyIndustryGDP_NAICS_81	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/81
+USStateQuarterlyIndustryGDP_NAICS_92	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/92
+WagesTotal_Worker_NAICSAccommodationFoodServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Earned by Population Working in the Accommodation and Food Services Industry
+WagesTotal_Worker_NAICSAdministrativeSupportWasteManagementRemediationServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Earned by Population Working in the Administrative and Support and Waste Management Services Industry
+WagesTotal_Worker_NAICSAgricultureForestryFishingHunting	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Earned by Population Working in the Agriculture, Forestry, Fishing, and Hunting Industry
+WagesTotal_Worker_NAICSArtsEntertainmentRecreation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Arts, Entertainment, and Recreation Industry
+WagesTotal_Worker_NAICSConstruction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Construction Industry
+WagesTotal_Worker_NAICSEducationalServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Educational Services Industry
+WagesTotal_Worker_NAICSFinanceInsurance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Finance and Insurance Industry
+WagesTotal_Worker_NAICSGoodsProducing	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Wages Total Of BLS Worker: NAICS/101
+WagesTotal_Worker_NAICSHealthCareSocialAssistance	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Health Care and Social Assistance Industry
+WagesTotal_Worker_NAICSInformation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Information Industry
+WagesTotal_Worker_NAICSManagementOfCompaniesEnterprises	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Management of Companies and Enterprises Industry
+WagesTotal_Worker_NAICSMiningQuarryingOilGasExtraction	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in the Mining, Quarrying, and Oil and Gas Extraction Industry
+WagesTotal_Worker_NAICSNonclassifiable	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Unclassified Workers
+WagesTotal_Worker_NAICSOtherServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages for Population Working in Other Services, Except Public Administration
+WagesTotal_Worker_NAICSProfessionalScientificTechnicalServices	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Professional, Scientific, and Technical Services Workers
+WagesTotal_Worker_NAICSPublicAdministration	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Public Administration Workers
+WagesTotal_Worker_NAICSRealEstateRentalLeasing	ok	2.8s	Total Wages Paid to Real Estate and Rental and Leasing Workers
+WagesTotal_Worker_NAICSServiceProviding	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Wages Total Of BLS Worker: NAICS/102
+WagesTotal_Worker_NAICSTotalAllIndustries	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Workers in All Industries
+WagesTotal_Worker_NAICSUtilities	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Utilities Workers
+WagesTotal_Worker_NAICSWholesaleTrade	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Total Wages Paid to Wholesale Trade Workers
+WindSpeed_UComponent_Height10Meters	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Wind Speed Of Place: Meter 10, U Component
+WindSpeed_VComponent_Height10Meters	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Wind Speed Of Place: Meter 10, V Component
+WithdrawalRate_Water_Aquaculture	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Aquaculture
+WithdrawalRate_Water_Domestic	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Domestic
+WithdrawalRate_Water_Industrial	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Industrial
+WithdrawalRate_Water_Irrigation	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Irrigation
+WithdrawalRate_Water_Livestock	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Livestock
+WithdrawalRate_Water_Mining	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Mining
+WithdrawalRate_Water_PublicSupply	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Public Supply
+WithdrawalRate_Water_Thermoelectric	fail	Could not draw this chartThe source returned no usable country-level data for this indicator.Try againTechnical details (copy them if you report the problem)whe	Withdrawal Rate Of Water: Thermoelectric
+Count_MortalityEvent_Asthma	ok	4.7s	Count Of Mortality Event: Asthma
+Count_MortalityEvent_Atherosclerosis	ok	4.1s	Count Of Mortality Event: Atherosclerosis
+Count_MortalityEvent_AtheroscleroticCardiovascularDiseaseSoDescribed	ok	3.8s	Count Of Mortality Event: Atherosclerotic Cardiovascular Disease So Described
+Count_MortalityEvent_CerebrovascularDiseases	ok	3.7s	Count Of Mortality Event: Cerebrovascular Diseases
+Count_MortalityEvent_CertainOtherIntestinalInfections	ok	4.0s	Count Of Mortality Event: Certain Other Intestinal Infections
+Count_MortalityEvent_CholelithiasisAndOtherDisordersOfGallbladder	ok	3.8s	Count Of Mortality Event: Cholelithiasis And Other Disorders Of Gallbladder
+Count_MortalityEvent_ChronicGlomerulonephritisNephritisAndNephritisNotSpecifiedAsAcuteOrChronicAndRenalSclerosisUnspecified	ok	3.7s	Count Of Mortality Event: Chronic Glomerulonephritis Nephritis And Nephritis Not Specified As Acute Or Chronic And Renal
+Count_MortalityEvent_ChronicLiverDiseaseAndCirrhosis	ok	4.0s	Count Of Mortality Event: Chronic Liver Disease And Cirrhosis
+Count_MortalityEvent_ChronicLowerRespiratoryDiseases	ok	3.9s	Count Of Mortality Event: Chronic Lower Respiratory Diseases
+Count_MortalityEvent_ComplicationsOfMedicalAndSurgicalCare	ok	3.6s	Count Of Mortality Event: Complications Of Medical And Surgical Care
+Count_MortalityEvent_DiabetesMellitus	ok	3.7s	Count Of Mortality Event: Diabetes Mellitus
+Count_MortalityEvent_DiseasesOfHeart	ok	3.7s	Count Of Mortality Event: Diseases Of Heart
+Count_MortalityEvent_Emphysema	ok	3.7s	Count Of Mortality Event: Emphysema
+Count_MortalityEvent_EnterocolitisDueToClostridiumDifficile	ok	3.7s	Count Of Mortality Event: Enterocolitis Due To Clostridium Difficile
+Count_MortalityEvent_Essential(Primary)HypertensionAndHypertensiveRenalDisease	ok	3.7s	Count Of Mortality Event: Essential(Primary)Hypertension And Hypertensive Renal Disease
+Count_MortalityEvent_EventsOfUndeterminedIntent	ok	3.9s	Count Of Mortality Event: Events Of Undetermined Intent
+Count_MortalityEvent_Falls	ok	3.8s	Count Of Mortality Event: Falls
+Count_MortalityEvent_HeartFailure	ok	3.8s	Count Of Mortality Event: Heart Failure
+Count_MortalityEvent_Hernia	ok	4.0s	Count Of Mortality Event: Hernia
+Count_MortalityEvent_HypertensiveHeartAndRenalDisease	ok	3.7s	Count Of Mortality Event: Hypertensive Heart And Renal Disease
+Count_MortalityEvent_HypertensiveHeartDisease	ok	3.7s	Count Of Mortality Event: Hypertensive Heart Disease
+Count_MortalityEvent_InSituNeoplasmsBenignNeoplasmsAndNeoplasmsOfUncertainOrUnknownBehavior	ok	3.7s	Count Of Mortality Event: In Situ Neoplasms Benign Neoplasms And Neoplasms Of Uncertain Or Unknown Behavior
+Count_MortalityEvent_Influenza	ok	3.7s	Count Of Mortality Event: Influenza
+Count_MortalityEvent_InfluenzaAndPneumonia	ok	3.7s	Count Of Mortality Event: Influenza And Pneumonia
+Count_MortalityEvent_IntentionalSelf-Harm(Suicide)ByDischargeOfFirearms	ok	3.7s	Count Of Mortality Event: Intentional Self-Harm(Suicide)By Discharge Of Firearms
+Count_MortalityEvent_IntentionalSelf-Harm(Suicide)ByOtherAndUnspecifiedMeansAndTheirSequelae	ok	3.7s	Count Of Mortality Event: Intentional Self-Harm(Suicide)By Other And Unspecified Means And Their Sequelae
+Count_MortalityEvent_IschemicHeartDiseases	ok	3.7s	Count Of Mortality Event: Ischemic Heart Diseases
+Count_MortalityEvent_Leukemia	ok	3.7s	Count Of Mortality Event: Leukemia
+Count_MortalityEvent_MalignantMelanomaOfSkin	ok	3.7s	Count Of Mortality Event: Malignant Melanoma Of Skin
+Count_MortalityEvent_MalignantNeoplasmOfBladder	ok	3.7s	Count Of Mortality Event: Malignant Neoplasm Of Bladder
+Count_MortalityEvent_MalignantNeoplasmOfBreast	ok	3.7s	Count Of Mortality Event: Malignant Neoplasm Of Breast
+Count_MortalityEvent_MalignantNeoplasmOfCervixUteri	ok	3.7s	Count Of Mortality Event: Malignant Neoplasm Of Cervix Uteri
+Count_MortalityEvent_MalignantNeoplasmOfEsophagus	ok	3.6s	Count Of Mortality Event: Malignant Neoplasm Of Esophagus
+Count_MortalityEvent_MalignantNeoplasmOfLarynx	ok	3.7s	Count Of Mortality Event: Malignant Neoplasm Of Larynx
+Count_MortalityEvent_MalignantNeoplasmOfOvary	ok	3.6s	Count Of Mortality Event: Malignant Neoplasm Of Ovary
+Count_MortalityEvent_MalignantNeoplasmOfPancreas	ok	3.7s	Count Of Mortality Event: Malignant Neoplasm Of Pancreas
+Count_MortalityEvent_MalignantNeoplasmOfProstate	ok	3.6s	Count Of Mortality Event: Malignant Neoplasm Of Prostate
+Count_MortalityEvent_MalignantNeoplasmOfStomach	ok	3.6s	Count Of Mortality Event: Malignant Neoplasm Of Stomach
+Count_MortalityEvent_MalignantNeoplasmsOfColonRectumAndAnus	ok	3.7s	Count Of Mortality Event: Malignant Neoplasms Of Colon Rectum And Anus
+Count_MortalityEvent_MalignantNeoplasmsOfCorpusUteriAndUterusPartUnspecified	ok	3.7s	Count Of Mortality Event: Malignant Neoplasms Of Corpus Uteri And Uterus Part Unspecified
+Count_MortalityEvent_MalignantNeoplasmsOfKidneyAndRenalPelvis	ok	3.7s	Count Of Mortality Event: Malignant Neoplasms Of Kidney And Renal Pelvis
+Count_MortalityEvent_MalignantNeoplasmsOfLipOralCavityAndPharynx	ok	4.1s	Count Of Mortality Event: Malignant Neoplasms Of Lip Oral Cavity And Pharynx
+Count_MortalityEvent_MalignantNeoplasmsOfLiverAndIntrahepaticBileDucts	ok	3.7s	Count Of Mortality Event: Malignant Neoplasms Of Liver And Intrahepatic Bile Ducts
+Count_MortalityEvent_MalignantNeoplasmsOfLymphoidHematopoieticAndRelatedTissue	ok	3.6s	Count Of Mortality Event: Malignant Neoplasms Of Lymphoid Hematopoietic And Related Tissue
+Count_MortalityEvent_MalignantNeoplasmsOfMeningesBrainAndOtherPartsOfCentralNervousSystem	ok	3.7s	Count Of Mortality Event: Malignant Neoplasms Of Meninges Brain And Other Parts Of Central Nervous System
+Count_MortalityEvent_MalignantNeoplasmsOfTracheaBronchusAndLung	ok	3.6s	Count Of Mortality Event: Malignant Neoplasms Of Trachea Bronchus And Lung
+Count_MortalityEvent_Malnutrition	ok	3.7s	Count Of Mortality Event: Malnutrition
+Count_MortalityEvent_MotorVehicleAccidents	ok	3.7s	Count Of Mortality Event: Motor Vehicle Accidents
+Count_MortalityEvent_MultipleMyelomaAndImmunoproliferativeNeoplasms	ok	3.7s	Count Of Mortality Event: Multiple Myeloma And Immunoproliferative Neoplasms
+Count_MortalityEvent_NephritisNephroticSyndromeAndNephrosis	ok	3.9s	Count Of Mortality Event: Nephritis Nephrotic Syndrome And Nephrosis
+Count_MortalityEvent_Non-HodgkinsLymphoma	ok	3.6s	Count Of Mortality Event: Non-Hodgkins Lymphoma
+Count_MortalityEvent_NontransportAccidents	ok	3.7s	Count Of Mortality Event: Nontransport Accidents
+Count_MortalityEvent_NutritionalDeficiencies	ok	3.7s	Count Of Mortality Event: Nutritional Deficiencies
+Count_MortalityEvent_OtherAcuteIschemicHeartDiseases	ok	3.7s	Count Of Mortality Event: Other Acute Ischemic Heart Diseases
+Count_MortalityEvent_OtherAndUnspecifiedEventsOfUndeterminedIntentAndTheirSequelae	ok	3.8s	Count Of Mortality Event: Other And Unspecified Events Of Undetermined Intent And Their Sequelae
+Count_MortalityEvent_OtherAndUnspecifiedNontransportAccidentsAndTheirSequelae	ok	3.6s	Count Of Mortality Event: Other And Unspecified Nontransport Accidents And Their Sequelae
+Count_MortalityEvent_OtherChronicLiverDiseaseAndCirrhosis	ok	4.0s	Count Of Mortality Event: Other Chronic Liver Disease And Cirrhosis
+Count_MortalityEvent_OtherChronicLowerRespiratoryDiseases	ok	3.6s	Count Of Mortality Event: Other Chronic Lower Respiratory Diseases
+Count_MortalityEvent_OtherDiseasesOfArteriesArteriolesAndCapillaries	ok	3.7s	Count Of Mortality Event: Other Diseases Of Arteries Arterioles And Capillaries
+Count_MortalityEvent_OtherDiseasesOfCirculatorySystem	ok	3.6s	Count Of Mortality Event: Other Diseases Of Circulatory System
+Count_MortalityEvent_OtherDiseasesOfRespiratorySystem	ok	3.7s	Count Of Mortality Event: Other Diseases Of Respiratory System
+Count_MortalityEvent_OtherDisordersOfCirculatorySystem	ok	4.0s	Count Of Mortality Event: Other Disorders Of Circulatory System
+Count_MortalityEvent_OtherFormsOfChronicIschemicHeartDisease	ok	3.7s	Count Of Mortality Event: Other Forms Of Chronic Ischemic Heart Disease
+Count_MortalityEvent_OtherHeartDiseases	ok	3.7s	Count Of Mortality Event: Other Heart Diseases
+Count_MortalityEvent_ParkinsonsDisease	ok	3.7s	Count Of Mortality Event: Parkinsons Disease
+Count_MortalityEvent_PepticUlcer	ok	3.8s	Count Of Mortality Event: Peptic Ulcer
+Count_MortalityEvent_Pneumonia	ok	3.7s	Count Of Mortality Event: Pneumonia
+Count_MortalityEvent_PneumonitisDueToSolidsAndLiquids	ok	3.6s	Count Of Mortality Event: Pneumonitis Due To Solids And Liquids
+Count_MortalityEvent_RenalFailure	ok	3.7s	Count Of Mortality Event: Renal Failure
+Count_MortalityEvent_Septicemia	ok	3.9s	Count Of Mortality Event: Septicemia
+Count_MortalityEvent_Suicide	ok	4.0s	Count of Mortality Event: Suicide
+Count_MortalityEvent_TransportAccidents	ok	3.7s	Count Of Mortality Event: Transport Accidents
+Count_MortalityEvent_VehicleCrashIncident	ok	20.4s	Count of mortality event in vehicle crash incident
+Count_MortalityEvent_ViralHepatitis	ok	3.7s	Count Of Mortality Event: Viral Hepatitis
+Count_MortalityEvent_WaterAirAndSpaceAndOtherAndUnspecifiedTransportAccidentsAndTheirSequelae	ok	3.7s	Count Of Mortality Event: Water Air And Space And Other And Unspecified Transport Accidents And Their Sequelae
+Count_Person_AbovePovertyLevelInThePast12Months	ok	4.0s	Population Above Poverty Level Status in Past Year
+Count_Person_AmbulatoryDifficulty	ok	3.5s	Population With Ambulatory Difficulty
+Count_Person_AmericanIndianAndAlaskaNativeAlone	ok	3.8s	Population American Indian or Alaska Native Alone (Person American Indian And Alaska Native Alone)
+Count_Person_AmericanIndianAndAlaskaNativeAloneOrInCombinationWithOneOrMoreOtherRaces	ok	3.9s	Population American Indian and Alaska Native, Monoracial/Multiracial
+Count_Person_AmericanIndianOrAlaskaNative	ok	3.6s	Population: American Indian Or Alaska Native
+Count_Person_AmericanIndianOrAlaskaNativeAlone	ok	3.7s	Population American Indian or Alaska Native Alone (Person American Indian Or Alaska Native Alone)
+Count_Person_AsianAlone	ok	3.7s	Population Asian Alone
+Count_Person_AsianAloneOrInCombinationWithOneOrMoreOtherRaces	ok	3.9s	Population Asian, Monoracial/Multiracial
+Count_Person_BlackOrAfricanAmericanAlone	ok	4.0s	Black Monoracial Population
+Count_Person_EducationalAttainmentLessThanHighSchoolGraduate	ok	3.5s	Population: Years 25 Onwards, Less Than High School Graduate
+Count_Person_EnrolledInSchool	ok	3.5s	Population Currently Enrolled in School
+Count_Person_Female	ok	3.9s	Female population
+Count_Person_ForeignBorn	ok	3.7s	Population: Foreign Born
+Count_Person_FullTimeYearRoundWorker	ok	3.7s	Population: Years 16 To 64, USC Full Time Year Round Worker
+Count_Person_NAICSFinanceInsuranceRealEstateRentalLeasing	ok	3.5s	Population: Years 16 Onwards, Civilian, BLS Employed, NAICS/52-53
+Count_Person_SOCNaturalResourcesConstructionMaintenanceOccupation	ok	3.6s	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-4
+Count_Person_SOCProductionTransportationMaterialMovingOccupation	ok	3.6s	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-5
+Count_Person_SOCSalesOfficeOccupation	ok	3.7s	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-3
+Count_Person_SOCServiceOccupation	ok	3.7s	Population: Years 16 Onwards, Civilian, BLS Employed, SO Cv 2018/high Level Aggregation-2
+Count_Person_SelfCareDifficulty	ok	3.4s	Population With Self Care Difficulty
+Count_Person_Separated	ok	3.8s	Population Who Are Married but Separated
+Count_Person_SomeOtherRaceAlone	ok	3.7s	Population Identifying as Some Other Race Alone
+Count_Person_SpeakEnglishNotAtAll	ok	3.8s	Population: Speak English Not At All, Years 5 Onwards, Language Other Than English
+Count_Person_SpeakEnglishNotWell	ok	3.5s	Population: Speak English Not Well, Years 5 Onwards, Language Other Than English
+Count_Person_SpeakEnglishWell	ok	3.5s	Population: Speak English Well, Years 5 Onwards, Language Other Than English
+Count_Person_TwoOrMoreRaces	ok	4.1s	Multiracial Population
+Count_Person_USCitizenBornAbroadOfAmericanParents	ok	3.4s	US Citizens Born Abroad to American Parents
+Count_Person_USCitizenBornInPuertoRicoOrUSIslandAreas	ok	3.5s	Population: US Citizen Born In Puerto Rico Or US Island Areas
+Count_Person_USCitizenByNaturalization	ok	3.5s	US Citizens by Naturalization
+Count_Person_Unemployed	ok	5.3s	Population: BLS Unemployed
+Count_Person_Upto14Years	ok	3.8s	Population: Years Upto 14
+Count_Person_Upto4Years	ok	4.0s	Population Aged Below 4
+Count_Person_Upto5Years	ok	3.7s	Population: Years Upto 5
+Count_Person_Upto64Years	ok	3.9s	Population: Years Upto 64
+Count_Person_Upto9Years	ok	3.6s	Population: Years Upto 9
+Count_Person_Veteran	ok	3.6s	Population: Years 18 Onwards, Civilian, Veteran
+Count_Person_VisionDifficulty	ok	3.5s	Population With Vision Difficulty
+Count_Person_WhiteAlone	ok	3.9s	White Monoracial Population
+Count_Person_WhiteAloneNotHispanicOrLatino	ok	3.8s	White Hispanic Monoracial Population
+Count_Person_WhiteAloneOrInCombinationWithOneOrMoreOtherRaces	ok	3.7s	White Population, Monoracial/Multiracial
+Count_Person_Widowed	ok	3.9s	Widowed Population
+Count_Person_WithDirectPurchaseHealthInsuranceOnly	ok	3.5s	Only Direct Purchasers of Health Insurance
+Count_Person_WithEmployerBasedHealthInsuranceOnly	ok	3.8s	Population With Only Employer-Based Health Insurance
+Count_Person_WithHealthInsurance	ok	3.7s	Population With Health Insurance
+Count_Person_WithMedicaidOrMeansTestedPublicCoverageOnly	ok	3.5s	Population With Only Medicaid or Means-Tested Public Coverage
+Count_Person_WithMedicareCoverageOnly	ok	3.8s	Population With Only Medicare Coverage
+Count_Person_WithPrivateHealthInsurance	ok	3.5s	Population With Private Health Insurance
+Count_Person_WithPrivateHealthInsuranceOnly	ok	3.5s	Population With Only Private Health Insurance
+Count_Person_WithPublicHealthInsurance	ok	3.6s	Population With Public Health Insurance
+Count_Person_WithPublicHealthInsuranceOnly	ok	3.5s	Population With Only Public Health Insurance
+Count_Person_WithTricareMilitaryHealthCoverageOnly	ok	3.5s	Population With Only TRICARE Military Health Coverage
+Count_Person_WithVAHealthCareOnly	ok	3.5s	Population With Only VA Health Care
+Count_Person_WorkPerWeek15To34Hour	ok	3.7s	Population: Years 16 To 64, Hour 15 To 34, Worked In The Past 12 Months
+Count_Person_WorkPerWeek1To14Hour	ok	3.7s	Population: Years 16 To 64, Hour 1 To 14, Worked In The Past 12 Months
+Count_Person_WorkPerWeek35OrMoreHour	ok	3.7s	Population: Years 16 To 64, Hour 35 Onwards, Worked In The Past 12 Months
+Count_Person_WorkPerYear14To26Week	ok	3.8s	Population: Years 16 To 64, Week 14 To 26, Worked In The Past 12 Months
+Count_Person_WorkPerYear1To13Week	ok	3.6s	Population: Years 16 To 64, Week 1 To 13, Worked In The Past 12 Months
+Count_Person_WorkPerYear27To39Week	ok	3.7s	Population: Years 16 To 64, Week 27 To 39, Worked In The Past 12 Months
+Count_Person_WorkPerYear40To47Week	ok	3.7s	Population: Years 16 To 64, Week 40 To 47, Worked In The Past 12 Months
+Count_Person_WorkPerYear48To49Week	ok	3.7s	Population: Years 16 To 64, Week 48 To 49, Worked In The Past 12 Months
+Count_Person_WorkPerYear50To52Week	ok	3.7s	Population: Years 16 To 64, Week 50 To 52, Worked In The Past 12 Months
+Count_Person_WorkedFullTime	ok	3.5s	Population: Years 16 Onwards, Male, USC Worked Full Time
+Count_Person_Years5To14	ok	3.6s	Population: Years 5 To 14
+Count_Person_YearsUpto1	ok	3.5s	Population: Years Upto 1
+Count_UnemploymentInsuranceClaim_ShortTimeCompensation	ok	6.2s	Count Of Unemployment Insurance Claim: Short Time Compensation
+Count_UnemploymentInsuranceClaim_UCFENoStateUnemploymentInsurance	ok	6.1s	Count Of Unemployment Insurance Claim: UCFE No State Unemployment Insurance
+Count_UnemploymentInsuranceClaim_UCXOnly	ok	6.0s	Count Of Unemployment Insurance Claim: UCX Only
+Count_VehicleCrashIncident_BlowingSandOrSoilOrDirt	ok	3.7s	Count of crash incidents where blowing sand or soil or dirt atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_Cloudy	ok	4.8s	Count of crash incidents where cloudy atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_CountyRoad	ok	8.5s	Count of crash incidents on county road
+Count_VehicleCrashIncident_Dark	ok	12.0s	Count of crash incidents in the dark
+Count_VehicleCrashIncident_DarkButLighted	ok	9.0s	Count of crash incidents in the dark with some light
+Count_VehicleCrashIncident_Dawn	ok	4.6s	Count of crash incidents where dawn level of light at the time of the crash
+Count_VehicleCrashIncident_Daylight	ok	14.6s	Count of crash incidents in daylight
+Count_VehicleCrashIncident_Dusk	ok	4.8s	Count of crash incidents where dusk level of light at the time of the crash
+Count_VehicleCrashIncident_FogOrSmokeOrSmog	ok	4.2s	Count of crash incidents where fog or smoke or smog atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_FourWayIntersection	ok	5.0s	Count of crash incidents where road intersection type is four way intersection
+Count_VehicleCrashIncident_GoreRoad	ok	3.8s	Count of crash incidents on gore road
+Count_VehicleCrashIncident_IndianReservation	ok	4.0s	Count of crash incidents on indian reservation
+Count_VehicleCrashIncident_InterstateRoad	ok	7.6s	Count of crash incidents on interstate road
+Count_VehicleCrashIncident_LocalStreet	ok	4.9s	Count of crash incidents on local street
+Count_VehicleCrashIncident_LocalStreetMunicipality	ok	7.1s	Count of crash incidents on local street municipality
+Count_VehicleCrashIncident_LocalStreetTownship	ok	4.7s	Count of crash incidents on local street township
+Count_VehicleCrashIncident_MilitaryJurisdiction	ok	3.6s	Count of crash incidents on military trafficway
+Count_VehicleCrashIncident_NHTSAOtherJurisdiction	ok	3.5s	Count of crash incidents on other location (Vehicle Crash Incident NHTSA Other Jurisdiction)
+Count_VehicleCrashIncident_NHTSAOtherLocation	ok	5.0s	Count of crash incidents on other location (Vehicle Crash Incident NHTSA Other Location)
+Count_VehicleCrashIncident_NHTSAOtherUSRoute	ok	4.8s	Count of crash incidents on other US route
+Count_VehicleCrashIncident_NHTSAOtherWeatherCondition	ok	3.7s	Count of crash incidents where other atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NHTSAUnknownJurisdiction	ok	3.8s	Count of crash incidents on unknown location (Vehicle Crash Incident NHTSA Unknown Jurisdiction)
+Count_VehicleCrashIncident_NHTSAUnknownLightLevel	ok	4.0s	Count of crash incidents where unknown level of light at the time of the crash
+Count_VehicleCrashIncident_NHTSAUnknownLocation	ok	4.0s	Count of crash incidents on unknown location (Vehicle Crash Incident NHTSA Unknown Location)
+Count_VehicleCrashIncident_NHTSAUnknownLocationType	ok	3.8s	Count of crash incident at unknown location type
+Count_VehicleCrashIncident_NHTSAUnknownWeather	ok	4.1s	Count of crash incidents where unknown atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NHTSAWeatherNotReported	ok	3.9s	Count of crash incidents where not reported atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_NationalHighway	ok	8.6s	Count of crash incidents occurred on national highway
+Count_VehicleCrashIncident_NationalParkService	ok	3.8s	Count of crash incidents on national park service trafficway
+Count_VehicleCrashIncident_NoAdverseWeatherCondition	ok	16.6s	Count of crash incidents where no adverse atmospheric condition existed at the time of the crash
+Count_VehicleCrashIncident_NoSpecialJurisdiction	ok	18.0s	Count of crash incidents on no special jurisdiction
+Count_VehicleCrashIncident_NotAWorkZone	ok	16.2s	Count of crash incidents in no work zone
+Count_VehicleCrashIncident_NotAnIntersection	ok	7.2s	Count of crash incidents where road intersection type is not an intersection
+Count_VehicleCrashIncident_NotOnNationalHighway	ok	10.5s	Count of crash incidents occurred not on national highway
+Count_VehicleCrashIncident_OffRoadway	ok	6.2s	Count of crash incidents off roadway
+Count_VehicleCrashIncident_OnMedian	ok	5.0s	Count of crash incidents on median
+Count_VehicleCrashIncident_OnRoadside	ok	9.6s	Count of crash incidents on roadside
+Count_VehicleCrashIncident_OnRoadway	ok	15.9s	Count of crash incidents on roadway
+Count_VehicleCrashIncident_OnShoulder	ok	5.5s	Count of crash incidents on shoulder
+Count_VehicleCrashIncident_OtherStateRoute	ok	5.3s	Count of crash incidents on other state route
+Count_VehicleCrashIncident_OutsideRightOfWay	ok	4.8s	Count of crash incidents on outside right of way
+Count_VehicleCrashIncident_ParkingLane	ok	3.8s	Count of crash incidents in parking lane
+Count_VehicleCrashIncident_RainOrMist	ok	6.3s	Count of crash incidents where rain or mist atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_RoadSeparator	ok	3.7s	Count of crash incidents on road separator
+Count_VehicleCrashIncident_Roundabout	ok	3.6s	Count of crash incidents where road intersection type is round about
+Count_VehicleCrashIncident_SevereCrosswind	ok	3.7s	Count of crash incidents where severe crosswind atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_SleetOrHail	ok	3.8s	Count of crash incidents where sleet or hail atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_Snow	ok	4.4s	Count of crash incidents where snow atmospheric conditions existed at the time of the crash
+Count_VehicleCrashIncident_StateHighway	ok	10.5s	Count of crash incidents on state highway
+Count_VehicleCrashIncident_TIntersection	ok	4.6s	Count of crash incidents where road intersection type is T-intersection
+Count_VehicleCrashIncident_USHighway	ok	7.3s	Count of crash incidents on US highway
+Count_VehicleCrashIncident_UnknownLight	ok	4.4s	Count of crash incidents where unknown light level of light at the time of the crash
+Count_VehicleCrashIncident_YIntersection	ok	3.7s	Count of crash incidents where road intersection type is Y-intersection
+Count_Worker_NAICSAccommodationFoodServices	ok	4.3s	Population Working in the Accommodation and Food Services Industry
+Count_Worker_NAICSAdministrativeSupportWasteManagementRemediationServices	ok	4.7s	Population Working in the Administrative and Support and Waste Management Services Industry
+Count_Worker_NAICSAgricultureForestryFishingHunting	ok	4.6s	Population Working in the Agriculture, Forestry, Fishing, and Hunting Industry
+Count_Worker_NAICSArtsEntertainmentRecreation	ok	4.3s	Population Working in the Arts, Entertainment, and Recreation Industry
+Count_Worker_NAICSConstruction	ok	4.3s	Population Working in the Construction Industry
+Count_Worker_NAICSEducationalServices	ok	4.2s	Population Working in the Educational Services Industry
+Count_Worker_NAICSFinanceInsurance	ok	4.2s	Population Working in the Finance and Insurance Industry
+Count_Worker_NAICSGoodsProducing	ok	4.2s	Count Of BLS Worker: NAICS/101
+Count_Worker_NAICSHealthCareSocialAssistance	ok	4.3s	Population Working in the Health Care and Social Assistance Industry
+Count_Worker_NAICSInformation	ok	4.2s	Population Working in the Information Industry
+Count_Worker_NAICSManagementOfCompaniesEnterprises	ok	4.2s	Population Working in the Management of Companies and Enterprises Industry
+Count_Worker_NAICSMiningQuarryingOilGasExtraction	ok	4.2s	Population Working in the Mining, Quarrying, and Oil and Gas Extraction Industry
+Count_Worker_NAICSNonclassifiable	ok	4.0s	Unclassified Workers
+Count_Worker_NAICSOtherServices	ok	4.2s	Population Working in Other Services, Except Public Administration
+Count_Worker_NAICSProfessionalScientificTechnicalServices	ok	4.4s	Professional, Scientific, and Technical Services Workers
+Count_Worker_NAICSPublicAdministration	ok	4.3s	Public Administration Workers
+Count_Worker_NAICSServiceProviding	ok	4.6s	Count Of BLS Worker: NAICS/102
+Count_Worker_NAICSTotalAllIndustries	ok	4.3s	Workers in All Industries
+Count_Worker_NAICSUtilities	ok	4.2s	Utilities Workers
+Count_Worker_NAICSWholesaleTrade	ok	4.2s	Wholesale Trade Workers
+MarketValue_Farm_AgriculturalProducts	ok	3.5s	Total Market Value of Agricultural Farms
+MarketValue_Farm_Crops	ok	3.7s	Market Value of Farms Growing Crops
+MarketValue_Farm_LivestockAndPoultry	ok	3.6s	Market Value of Livestock and Poultry on a Farm
+MarketValue_Farm_MachineryAndEquipment	ok	3.5s	Market Value of Farm Machinery and Equipment
+Mean_Area_Farm	ok	3.5s	Mean Area of Farm
+Mean_Expenses_Farm	ok	3.5s	Mean Expenses of Farm
+Mean_Income_Household	ok	3.6s	Average Income for Households
+Median_Area_Farm	ok	3.8s	Median Area of Farm
+MonetaryValue_Farm_GovernmentPayment	ok	3.7s	Monetary Value of Government Payments to Farms
+Monthly_Count_ElectricityConsumer	ok	4.2s	Electricity Consumers in a Month
+Monthly_Generation_Electricity	ok	6.3s	Net generation, all fuels, all sectors, monthly
+Monthly_RetailSales_Electricity	ok	4.0s	Retail sales of electricity, all sectors, monthly
+Monthly_SalesRevenue_Electricity	ok	4.1s	Revenue from retail sales of electricity, all sectors, monthly
+NetMeasure_Income_Farm	ok	3.5s	Total Farm Income Net Measure
+QuantitySold_FarmInventory_CattleAndCalves	ok	3.5s	Quantity of Cattle and Calves Sold From Farms
+QuantitySold_FarmInventory_HogsAndPigs	ok	3.5s	Quantity of Hogs and Pigs Sold From Farms
+Quarterly_Count_ElectricityConsumer	ok	3.9s	Number of customer accounts, all sectors, quarterly
+Quarterly_Generation_Electricity	ok	3.8s	Net generation, all fuels, all sectors, quarterly
+Quarterly_RetailSales_Electricity	ok	3.7s	Retail sales of electricity, all sectors, quarterly
+Quarterly_SalesRevenue_Electricity	ok	3.8s	Revenue from retail sales of electricity, all sectors, quarterly
+RegionalPriceParity_Product_BEAAllItems	ok	3.7s	Regional price parity: all items
+RegionalPriceParity_Product_BEAGoods	ok	4.0s	Regional price parity: goods
+RegionalPriceParity_Product_BEAServicesHousing	ok	3.6s	Regional price parity: services - housing
+RegionalPriceParity_Product_BEAServicesOthers	ok	3.6s	Regional price parity: services - other
+RegionalPriceParity_Product_BEAServicesUtilities	ok	3.6s	Regional price parity: services - utilities
+RetailDrugDistribution_DrugDistribution_Alfentanil	ok	3.9s	Retail Drug Distribution: Drug/dea/9737
+RetailDrugDistribution_DrugDistribution_Amobarbital	ok	4.0s	Retail Drug Distribution: Drug/dea/2125
+RetailDrugDistribution_DrugDistribution_Amphetamine	ok	3.7s	Amount of Amphetamine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Buprenorphine	ok	4.0s	Retail Drug Distribution: Drug/dea/9064
+RetailDrugDistribution_DrugDistribution_Butalbital	ok	3.6s	Retail Drug Distribution: Drug/dea/2165
+RetailDrugDistribution_DrugDistribution_Cocaine	ok	3.7s	Retail Drug Distribution: Drug/dea/9041 L
+RetailDrugDistribution_DrugDistribution_Codeine	ok	3.9s	Amount of Codeine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_DMethamphetamine	ok	3.7s	Retail Drug Distribution: Drug/dea/1105 D
+RetailDrugDistribution_DrugDistribution_Dihydrocodeine	ok	3.9s	Retail Drug Distribution: Drug/dea/9120
+RetailDrugDistribution_DrugDistribution_Fentanyl	ok	3.7s	Retail Drug Distribution: Drug/dea/9801
+RetailDrugDistribution_DrugDistribution_Hydrocodone	ok	3.6s	Amount of Hydrocodone Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Hydromorphone	ok	3.6s	Retail Drug Distribution: Drug/dea/9150
+RetailDrugDistribution_DrugDistribution_Levorphanol	ok	3.6s	Retail Drug Distribution: Drug/dea/9220 L
+RetailDrugDistribution_DrugDistribution_Lisdexamfetamine	ok	3.7s	Retail Drug Distribution: Drug/dea/1205
+RetailDrugDistribution_DrugDistribution_Methadone	ok	3.6s	Retail Drug Distribution: Drug/dea/9250 B
+RetailDrugDistribution_DrugDistribution_Methylphenidate	ok	3.8s	Retail Drug Distribution: Drug/dea/1724
+RetailDrugDistribution_DrugDistribution_Morphine	ok	3.6s	Amount of Morphine Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Nabilone	ok	4.0s	Retail Drug Distribution: Drug/dea/7379
+RetailDrugDistribution_DrugDistribution_Oxycodone	ok	3.6s	Amount of Oxycodone Distributed Through Retail Drug Channels
+RetailDrugDistribution_DrugDistribution_Oxymorphone	ok	4.0s	Retail Drug Distribution: Drug/dea/9652
+RetailDrugDistribution_DrugDistribution_Pentobarbital	ok	3.8s	Retail Drug Distribution: Drug/dea/2270
+RetailDrugDistribution_DrugDistribution_Pethidine	ok	4.1s	Retail Drug Distribution: Drug/dea/9230
+RetailDrugDistribution_DrugDistribution_PowderedOpium	ok	3.7s	Retail Drug Distribution: Drug/dea/9639
+RetailDrugDistribution_DrugDistribution_Remifentanil	ok	3.6s	Retail Drug Distribution: Drug/dea/9739
+RetailDrugDistribution_DrugDistribution_Secobarbital	ok	3.7s	Retail Drug Distribution: Drug/dea/2315
+RetailDrugDistribution_DrugDistribution_Sufentanil	ok	3.6s	Retail Drug Distribution: Drug/dea/9740
+USStateQuarterlyIndustryGDP_NAICS_22	ok	3.8s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/22
+USStateQuarterlyIndustryGDP_NAICS_23	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/23
+USStateQuarterlyIndustryGDP_NAICS_42	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/42
+USStateQuarterlyIndustryGDP_NAICS_51	ok	3.8s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/51
+USStateQuarterlyIndustryGDP_NAICS_52	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/52
+USStateQuarterlyIndustryGDP_NAICS_53	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/53
+USStateQuarterlyIndustryGDP_NAICS_54	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/54
+USStateQuarterlyIndustryGDP_NAICS_55	ok	3.8s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/55
+USStateQuarterlyIndustryGDP_NAICS_56	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/56
+USStateQuarterlyIndustryGDP_NAICS_61	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/61
+USStateQuarterlyIndustryGDP_NAICS_62	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/62
+USStateQuarterlyIndustryGDP_NAICS_71	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/71
+USStateQuarterlyIndustryGDP_NAICS_72	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/72
+USStateQuarterlyIndustryGDP_NAICS_81	ok	3.6s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/81
+USStateQuarterlyIndustryGDP_NAICS_92	ok	3.7s	Amount Of Economic Activity (Nominal): Gross Domestic Production, NAICS/92
+WagesTotal_Worker_NAICSAccommodationFoodServices	ok	3.9s	Total Wages Earned by Population Working in the Accommodation and Food Services Industry
+WagesTotal_Worker_NAICSAdministrativeSupportWasteManagementRemediationServices	ok	3.9s	Total Wages Earned by Population Working in the Administrative and Support and Waste Management Services Industry
+WagesTotal_Worker_NAICSAgricultureForestryFishingHunting	ok	3.9s	Total Wages Earned by Population Working in the Agriculture, Forestry, Fishing, and Hunting Industry
+WagesTotal_Worker_NAICSArtsEntertainmentRecreation	ok	3.9s	Total Wages for Population Working in the Arts, Entertainment, and Recreation Industry
+WagesTotal_Worker_NAICSConstruction	ok	3.8s	Total Wages for Population Working in the Construction Industry
+WagesTotal_Worker_NAICSEducationalServices	ok	4.0s	Total Wages for Population Working in the Educational Services Industry
+WagesTotal_Worker_NAICSFinanceInsurance	ok	4.3s	Total Wages for Population Working in the Finance and Insurance Industry
+WagesTotal_Worker_NAICSGoodsProducing	ok	3.9s	Wages Total Of BLS Worker: NAICS/101
+WagesTotal_Worker_NAICSHealthCareSocialAssistance	ok	4.1s	Total Wages for Population Working in the Health Care and Social Assistance Industry
+WagesTotal_Worker_NAICSInformation	ok	3.9s	Total Wages for Population Working in the Information Industry
+WagesTotal_Worker_NAICSManagementOfCompaniesEnterprises	ok	3.8s	Total Wages for Population Working in the Management of Companies and Enterprises Industry
+WagesTotal_Worker_NAICSMiningQuarryingOilGasExtraction	ok	3.9s	Total Wages for Population Working in the Mining, Quarrying, and Oil and Gas Extraction Industry
+WagesTotal_Worker_NAICSNonclassifiable	ok	3.6s	Total Wages Paid to Unclassified Workers
+WagesTotal_Worker_NAICSOtherServices	ok	3.9s	Total Wages for Population Working in Other Services, Except Public Administration
+WagesTotal_Worker_NAICSProfessionalScientificTechnicalServices	ok	3.8s	Total Wages Paid to Professional, Scientific, and Technical Services Workers
+WagesTotal_Worker_NAICSPublicAdministration	ok	3.9s	Total Wages Paid to Public Administration Workers
+WagesTotal_Worker_NAICSServiceProviding	ok	3.8s	Wages Total Of BLS Worker: NAICS/102
+WagesTotal_Worker_NAICSTotalAllIndustries	ok	3.9s	Total Wages Paid to Workers in All Industries
+WagesTotal_Worker_NAICSUtilities	ok	3.9s	Total Wages Paid to Utilities Workers
+WagesTotal_Worker_NAICSWholesaleTrade	ok	3.9s	Total Wages Paid to Wholesale Trade Workers
+WindSpeed_UComponent_Height10Meters	ok	4.5s	Wind Speed Of Place: Meter 10, U Component
+WindSpeed_VComponent_Height10Meters	ok	4.4s	Wind Speed Of Place: Meter 10, V Component
+WithdrawalRate_Water_Aquaculture	ok	3.5s	Withdrawal Rate Of Water: Aquaculture
+WithdrawalRate_Water_Domestic	ok	3.5s	Withdrawal Rate Of Water: Domestic
+WithdrawalRate_Water_Industrial	ok	3.5s	Withdrawal Rate Of Water: Industrial
+WithdrawalRate_Water_Irrigation	ok	3.5s	Withdrawal Rate Of Water: Irrigation
+WithdrawalRate_Water_Livestock	ok	3.5s	Withdrawal Rate Of Water: Livestock
+WithdrawalRate_Water_Mining	ok	3.5s	Withdrawal Rate Of Water: Mining
+WithdrawalRate_Water_PublicSupply	ok	3.5s	Withdrawal Rate Of Water: Public Supply
+WithdrawalRate_Water_Thermoelectric	ok	3.5s	Withdrawal Rate Of Water: Thermoelectric
