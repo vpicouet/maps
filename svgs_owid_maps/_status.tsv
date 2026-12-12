@@ -1,0 +1,64 @@
+md:air-pollution	ok	12.2s	Air Pollution
+md:academic-performance	ok	13.1s	Average academic performance of 15-year-olds (by subject and gender)
+md:adult-obesity	ok	14.2s	Adult obesity
+md:children-not-in-school	ok	16.3s	Children out of school (by level of education and gender)
+md:animal-welfare	ok	16.4s	Animal Welfare
+md:chickens-killed-for-eggs	ok	16.2s	Chickens killed in egg production
+md:conflict-data	ok	13.6s	Conflict
+md:climate-change	ok	13.3s	Climate Change Impacts
+md:co2	ok	13.6s	CO₂ and Greenhouse Gas Emissions
+md:crop-yields	ok	12.1s	Crop Yields
+md:countries-in-conflict-data	ok	12.3s	Countries in Conflict
+md:covid	ok	11.7s	COVID-19
+md:education-spending	ok	3.3s	Government spending on education (by spending type and level of education)
+md:electricity-mix	ok	12.3s	Electricity mix
+md:democracy	ok	11.9s	Democracy
+md:female-teachers	ok	10.2s	Share of teachers who are women (by level of education)
+md:fertilizer-use	ok	13.0s	Fertilizer production, trade and use (by nutrient and metric)
+md:energy-mix	ok	13.9s	Energy mix
+md:fish-stocks	ok	14.7s	Fish Stocks
+md:food-footprints	ok	15.8s	Environmental Impacts of Food
+md:fertilizers	ok	15.6s	Fertilizers
+md:fossil-fuels	ok	15.6s	Fossil fuels
+md:gini-coefficient-lis	ok	14.1s	Gini coefficient (Luxembourg Income Study)
+md:food-prices	ok	13.6s	Food Prices
+md:gini-coefficient-wid	ok	13.3s	Gini coefficient (World Inequality Database)
+md:global-food	ok	13.5s	Global Food
+md:gini-coefficient-wb	ok	13.5s	Gini coefficient (World Bank)
+md:ihme-deaths-air-pollution	fail	Could not draw this chartOur World in Data does not allow this indicator to be redistributed (its data comes from a third-party source that only OWID may show):	Deaths from air pollution
+md:impacts-of-energy-sources	ok	14.3s	Impacts of Energy Production
+md:habitat-loss	ok	15.7s	Species Habitat Availability
+md:incomes-across-distribution-lis-explorer	ok	16.7s	Incomes Across the Distribution - Luxembourg Income Study
+md:incomes-of-the-richest	ok	16.0s	Income shares of the richest (World Inequality Database)
+md:incomes-across-distribution-lis	ok	15.0s	Incomes across the distribution (Luxembourg Income Study)
+md:influenza	ok	14.3s	Influenza
+md:labor-force-participation-rate	ok	14.1s	Labor force participation rate (ILO)
+md:inequality-lis	ok	14.3s	Inequality - Luxembourg Income Study
+md:literacy	ok	14.2s	Literacy rates (by age group and gender)
+md:migration-origin-destination	ok	15.1s	Migration (to and from each country)
+md:learning-outcomes	ok	14.7s	Learning outcomes in reading and mathematics (by education level, subject, and gender)
+md:monkeypox	ok	15.0s	Mpox
+md:natural-disasters-deaths	ok	13.7s	Deaths from natural disasters
+md:minerals	ok	13.7s	Minerals
+md:natural-disasters-people-affected	ok	13.4s	People affected by natural disasters
+md:net-migration-metrics	ok	15.9s	Net migration
+md:natural-disasters-economic-damages	ok	16.3s	Economic damages from natural disasters
+md:palma-ratio-wid	ok	16.5s	Palma ratio (World Inequality Database)
+md:plastic-entering-ocean	ok	31.5s	Plastics entering the ocean from rivers (by measure)
+md:palma-ratio-wb	ok	30.9s	Palma ratio (World Bank)
+md:plastic-waste-and-pollution	ok	30.8s	Plastic Waste and Pollution
+md:plastic-waste-generation	ok	16.9s	Plastic waste generation (by measure)
+md:plastic-pollution	ok	17.6s	Plastic pollution (by type and source of pollution)
+md:population-and-demography	ok	17.0s	Population & Demography
+md:poverty-lis	ok	13.9s	Poverty - Luxembourg Income Study
+md:plastic-waste-trade	ok	13.8s	Plastic waste trade (by metric and rate)
+md:qualified-and-trained-teachers	ok	14.2s	Qualified and trained teachers (by level of education and teacher qualification)
+md:prevalence-of-mental-disorders	fail	Could not draw this chartOur World in Data does not allow this indicator to be redistributed (its data comes from a third-party source that only OWID may show):	Prevalence of mental disorders (by disorder, sex, and age)
+md:religious-composition	ok	14.8s	Religious composition
+md:school-completion	ok	13.9s	School completion rates (by level of education and gender)
+md:remittances	ok	13.0s	Remittances
+md:school-enrolment	ok	14.1s	School enrollment rates (by level of education and gender)
+md:ways-of-dealing-with-anxiety-depression	ok	14.0s	How do people deal with anxiety or depression?
+md:vaccination-coverage-who-unicef	ok	14.0s	Childhood vaccination coverage (by vaccine)
+md:wealth-share-richest	ok	13.8s	Wealth share of the richest (World Inequality Database)
+md:years-of-schooling	ok	11.8s	Years of schooling (by level of education and gender)
